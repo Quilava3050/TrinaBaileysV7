@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-   A Baileys v7 fork with single-session VoIP, business interaction pills, MAX media label, image polls, song messages, member labels, and group moderation reports.
+   A Baileys v7 fork with single-session VoIP, image polls, song messages, member labels, and group moderation reports.
    <br><br>
    <a href="https://www.npmjs.com/package/trinabaileys">
       <img src="https://img.shields.io/npm/v/trinabaileys?style=for-the-badge&logo=npm"/>
@@ -40,8 +40,6 @@ npm i trinabaileys
 ### TrinaBaileys Highlights
 
 - **Single-session VoIP (`sock.voip`)** — accept WhatsApp group calls and feed live audio (for example music playback / playcall) from the same auth session as the bot, without a second client or pairing. Requires the optional peers `@roamhq/wrtc` and `libmlow-wasm-fork`. VoIP is lazy-loaded and disabled by default, so a missing native dependency does not take down the chat socket.
-- **Business interaction pills** — `businessPills` on outgoing messages renders the business card actions (chat, shop, profile, catalog, call, and more) for WhatsApp Business numbers.
-- **MAX media label** — send image/video with the MAX (original quality) label.
 - **Image polls** — poll options with images, usable for card/hand selection UIs.
 - **Song messages** — `type: 'song'` music message support.
 - **Member label / admin badge** — `showAdminBadge` and member labels in groups.
@@ -138,10 +136,8 @@ This fork designed for production use with a focus on clarity and safety:
 - 🖼️ Fixed an issue where media could not be sent to newsletters due to an upstream issue.
 - 📁 Reintroduced [`makeInMemoryStore`](#%EF%B8%8F-implementing-data-store) with a minimal ESM adaptation and small adjustments for Baileys v7.
 - 📦 Switched FFmpeg execution from `exec` to `spawn` for safer process handling.
-- 🗃️ Added [`@napi-rs/image`](https://www.npmjs.com/package/@napi-rs/image) as a supported image processing backend in [`getImageProcessingLibrary()`](#%EF%B8%8F-image-processing), offering a balance between performance and compatibility.
 - ◻️ Reintroduced `printQRInTerminal` in `makeWASocket()`.
 - 📡 Migrated signal transport to a Rust-based WASM.
-- 🌱 Reduced transitive dependencies from 13 to just 2 with optional peer integrations.
 
 ### 📨 Messages Handling & Compatibility
 - 📩 Expanded messages support for:
@@ -166,45 +162,14 @@ This fork designed for production use with a focus on clarity and safety:
    - 🔧 [`ephemeral`](#-ephemeral), [`groupStatus`](#%E2%80%8D%E2%80%8D-group-status), [`isLottie`](#-lottie-sticker), [`spoiler`](#-spoiler), [`viewOnce`](#%EF%B8%8F-view-once), [`viewOnceV2`](#%EF%B8%8F-view-once-v2), [`viewOnceV2Extension`](#%EF%B8%8F-view-once-v2-extension), [`interactiveAsTemplate`](#%EF%B8%8F-interactive) - Message wrappers
    - 🔒 [`secureMetaServiceLabel`](#%EF%B8%8F-secure-meta-service-label) - Secure meta service label on message
    - 📄 [`raw`](#-raw) - Build your message manually **(DO NOT USE FOR EXPLOITATION)**
+- `businessPills` option for business card actions on outgoing messages from WhatsApp Business numbers.
+- MAX (original quality) label option for image/video messages.
 
 ### 📥 Installation
 
-Choose one of the following methods to install `trinabaileys`.
-
-- 📄 Via `package.json`
-
-```json
-# NPM
-"dependencies": {
-   "trinabaileys": "latest"
-}
-
-# GitHub
-"dependencies": {
-   "trinabaileys": "github:Quilava3050/TrinaBaileysV7"
-}
-```
-
-- ⌨️ Via terminal
-
 ```bash
-# NPM
-npm i trinabaileys@latest
-
-# GitHub
-npm i github:Quilava3050/TrinaBaileysV7
+npm i trinabaileys
 ```
-
-- 🔗 Peer Dependencies
-  - One of `@napi-rs/image@^1.12.0`, `jimp@^1.6.0`, or `sharp@>=0.33.0` is required for thumbnail generation and other image processing operations.
-  - `better-sqlite3@>=11.0.0` is required for `useSqliteAuthState` when using Node.js versions below `22.13`.
-  - `qr@>=0.5.0` is required for `printQRInTerminal`.
-  - `ws@^8.13.0` is required when using Node.js versions below `22.0`.
-  - `@roamhq/wrtc@>=0.10.0` and `libmlow-wasm-fork@^0.2.0` are required only for `sock.voip` (call audio).
-
-- ⚙️ System Dependencies
-  - `ffmpeg` is required for video thumbnail extraction, audio waveform generation, and other media processing operations.
-  - `ffprobe` is required for media metadata inspection (MediaInfo).
 
 #### 🧩 Import (ESM & CJS)
 
