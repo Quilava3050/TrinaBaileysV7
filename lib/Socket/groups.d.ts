@@ -24,6 +24,8 @@ export function makeGroupsSocket(config: any): {
         linkedParent: any;
         restrict: boolean;
         announce: boolean;
+    allowAdminReports: boolean;
+        allowAdminReports: boolean;
         isCommunity: boolean;
         isCommunityAnnounce: boolean;
         joinApprovalMode: boolean;
@@ -55,6 +57,8 @@ export function makeGroupsSocket(config: any): {
         linkedParent: any;
         restrict: boolean;
         announce: boolean;
+    allowAdminReports: boolean;
+        allowAdminReports: boolean;
         isCommunity: boolean;
         isCommunityAnnounce: boolean;
         joinApprovalMode: boolean;
@@ -108,6 +112,8 @@ export function makeGroupsSocket(config: any): {
         linkedParent: any;
         restrict: boolean;
         announce: boolean;
+    allowAdminReports: boolean;
+        allowAdminReports: boolean;
         isCommunity: boolean;
         isCommunityAnnounce: boolean;
         joinApprovalMode: boolean;
@@ -118,6 +124,15 @@ export function makeGroupsSocket(config: any): {
     groupToggleEphemeral: (jid: any, ephemeralExpiration: any) => Promise<void>;
     groupSettingUpdate: (jid: any, setting: any) => Promise<void>;
     groupMemberAddMode: (jid: any, mode: any) => Promise<void>;
+    groupAllowAdminReports: (jid: any, allow: any) => Promise<void>;
+    groupFetchAdminReports: (jid: any) => Promise<{
+        messageId: any;
+        reporters: {
+            jid: any;
+            timestamp: number;
+        }[];
+    }[]>;
+    groupReportMessageToAdmins: (jid: any, messageId: any) => Promise<void>;
     groupJoinApprovalMode: (jid: any, mode: any) => Promise<void>;
     groupFetchAllParticipating: () => Promise<{}>;
     findUserId: (pnLid: any) => Promise<{
@@ -277,6 +292,7 @@ export function extractGroupMetadata(result: any): {
     linkedParent: any;
     restrict: boolean;
     announce: boolean;
+    allowAdminReports: boolean;
     isCommunity: boolean;
     isCommunityAnnounce: boolean;
     joinApprovalMode: boolean;
@@ -284,3 +300,10 @@ export function extractGroupMetadata(result: any): {
     participants: any;
     ephemeralDuration: number | undefined;
 };
+export function extractGroupAdminReports(result: any): {
+    messageId: any;
+    reporters: {
+        jid: any;
+        timestamp: number;
+    }[];
+}[];

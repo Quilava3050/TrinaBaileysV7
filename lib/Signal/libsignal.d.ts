@@ -1,4 +1,5 @@
 export function makeLibSignalRepository(auth: any, logger: any, pnToLIDFunc: any): {
+    supportsStatusSessions: boolean;
     decryptGroupMessage({ group, authorJid, msg }: {
         group: any;
         authorJid: any;
@@ -8,14 +9,16 @@ export function makeLibSignalRepository(auth: any, logger: any, pnToLIDFunc: any
         item: any;
         authorJid: any;
     }): Promise<any>;
-    decryptMessage({ jid, type, ciphertext }: {
+    decryptMessage({ jid, type, ciphertext, sessionScope }: {
         jid: any;
         type: any;
         ciphertext: any;
+        sessionScope?: 'status';
     }): Promise<any>;
-    encryptMessage({ jid, data }: {
+    encryptMessage({ jid, data, sessionScope }: {
         jid: any;
         data: any;
+        sessionScope?: 'status';
     }): Promise<any>;
     encryptGroupMessage({ group, meId, data }: {
         group: any;
@@ -30,24 +33,25 @@ export function makeLibSignalRepository(auth: any, logger: any, pnToLIDFunc: any
         group: any;
         meId: any;
     }): Promise<boolean>;
-    getSessionInfo(jid: any): Promise<{
+    getSessionInfo(jid: any, sessionScope?: 'status'): Promise<{
         baseKey: Uint8Array<any>;
         registrationId: number;
     } | null>;
-    injectE2ESession({ jid, session }: {
+    injectE2ESession({ jid, session, sessionScope }: {
         jid: any;
         session: any;
+        sessionScope?: 'status';
     }): Promise<any>;
     jidToSignalProtocolAddress(jid: any): string;
     lidMapping: LIDMappingStore;
-    validateSession(jid: any): Promise<{
+    validateSession(jid: any, sessionScope?: 'status'): Promise<{
         exists: boolean;
         reason: string;
     } | {
         exists: boolean;
         reason?: undefined;
     }>;
-    deleteSession(jids: any): Promise<any>;
+    deleteSession(jids: any, sessionScope?: 'default' | 'status'): Promise<any>;
     close(): void;
     migrateSession(fromJid: any, toJid: any): Promise<any>;
 };
