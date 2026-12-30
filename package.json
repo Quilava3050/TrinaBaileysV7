@@ -45,7 +45,9 @@
       "jimp": "^1.6.0",
       "qr": ">=0.5.0",
       "sharp": ">=0.33.0",
-      "ws": "^8.13.0"
+      "ws": "^8.13.0",
+      "@roamhq/wrtc": ">=0.10.0",
+      "libmlow-wasm-fork": "^0.2.0"
    },
    "peerDependenciesMeta": {
       "@napi-rs/image": {
@@ -64,6 +66,12 @@
          "optional": true
       },
       "ws": {
+         "optional": true
+      },
+      "@roamhq/wrtc": {
+         "optional": true
+      },
+      "libmlow-wasm-fork": {
          "optional": true
       }
    },
