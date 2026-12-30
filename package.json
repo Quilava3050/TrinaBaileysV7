@@ -1,7 +1,7 @@
 {
-   "name": "@itsliaaa/baileys",
+   "name": "trinabaileys",
    "version": "0.5.6",
-   "description": "A lightweight, dependency-minimal Baileys v7 fork with newsletter media upload fixes, interactive messages, albums, and extended message type support.",
+   "description": "TrinaBaileys \u2014 a Baileys v7 fork with single-session VoIP (sock.voip), business pills, MAX media label, image polls, song messages, member labels, and group moderation reports.",
    "main": "lib/index.js",
    "types": "lib/index.d.ts",
    "type": "module",
@@ -13,12 +13,14 @@
    },
    "repository": {
       "type": "git",
-      "url": "git+https://github.com/itsliaaa/baileys.git"
+      "url": "git+https://github.com/Quilava3050/TrinaBaileysV7.git"
    },
    "files": [
       "lib/**/*",
       "WAProto/**/*",
-      "engine-requirements.js"
+      "engine-requirements.js",
+      "README.md",
+      "LICENSE"
    ],
    "keywords": [
       "automation",
@@ -30,9 +32,13 @@
       "whatsapp",
       "whatsapp-api",
       "whatsapp-bot",
-      "whatsapp-web"
+      "whatsapp-web",
+      "trinabaileys",
+      "voip",
+      "whatsapp-call",
+      "playcall"
    ],
-   "homepage": "https://github.com/itsliaaa/baileys#readme",
+   "homepage": "https://github.com/Quilava3050/TrinaBaileysV7#readme",
    "author": "Lia Wynn",
    "license": "MIT",
    "dependencies": {
@@ -104,5 +110,8 @@
       "underscore": "^1.13.8",
       "yaml@npm:^2.6.1": "^2.8.4"
    },
-   "packageManager": "yarn@4.9.2"
+   "packageManager": "yarn@4.9.2",
+   "bugs": {
+      "url": "https://github.com/Quilava3050/TrinaBaileysV7/issues"
+   }
 }
