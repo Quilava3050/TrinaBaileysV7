@@ -44,8 +44,24 @@ npm i trinabaileys
 - **Song messages** — `type: 'song'` music message support.
 - **Member label / admin badge** — `showAdminBadge` and member labels in groups.
 - **Group moderation reports** — `groupReportMessageToAdmins`, `groupFetchAdminReports`, and `groupAllowAdminReports` with the `group.admin-report` event.
-- **Audio waveform** — waveform generation for voice notes.
+- **Audio waveform** — voice-note waveforms computed from the decoded audio itself (64 peak buckets normalized to 0–100), with the real duration, via ffmpeg.
+- **Bot detection (`isBot`)** — heuristic check, from the message ID pattern, whether a message was most likely sent by a bot library instead of an official WhatsApp client.
+- **Nested quoted messages** — `getQuotedChain`, `getDeepestQuotedMessage`, and `downloadQuotedMedia` walk quoted-inside-quoted messages, so replying to a sticker that quoted a photo can still fetch the original photo and its caption.
+- **Proto verify** — every WAProto type carries a protobufjs-style `verify(message)` (returns `null` when valid, otherwise a string describing the first problem).
 - No obfuscation, and no auto-follow channel (newsletter) behavior.
+
+```js
+import { isBot, getDeepestQuotedMessage, downloadQuotedMedia, proto } from 'trinabaileys'
+
+isBot(message) // true when the message ID looks bot-generated (heuristic)
+
+const deepest = getDeepestQuotedMessage(message)
+deepest?.caption // caption of the innermost quoted message, if any
+const buffer = await downloadQuotedMedia(message, 'buffer')
+
+proto.Message.verify({ conversation: 'hi' }) // null
+proto.Message.verify({ conversation: 123 }) // '.proto.Message.conversation: string expected'
+```
 
 ### 📋 Table of Contents
 - [📋 Table of Contents](#-table-of-contents)

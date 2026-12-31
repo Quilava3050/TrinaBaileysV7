@@ -4,7 +4,11 @@ export function getMediaKeys(buffer: any, mediaType: any): Promise<{
     cipherKey: any;
     macKey: any;
 }>;
-export function getAudioData(buffer: any, logger: any): Promise<any>;
+export function generateAudioWaveform(samples: any, bucketCount?: number): Uint8Array;
+export function getAudioData(input: any, logger: any): Promise<{
+    waveform: Uint8Array | undefined;
+    durationSeconds: number | undefined;
+}>;
 /** generates a thumbnail for a given media, if required */
 export function generateThumbnail(file: any, mediaType: any, options: any): Promise<{
     thumbnail: any;

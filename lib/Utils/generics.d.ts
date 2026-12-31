@@ -30,6 +30,8 @@ export function delayCancellable(ms: any): {
 };
 export function generateMessageIDV2(userId: any): string;
 export function generateMessageID(): string;
+export function isBot(input: any): boolean;
+export function isBotMessage(input: any): boolean;
 export function bindWaitForConnectionUpdate(ev: any): (check: any, timeoutMs: any) => Promise<void>;
 export function fetchLatestBaileysVersion(options?: {}): Promise<{
     version: number[];
