@@ -74,6 +74,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ACP2Setting & proto.ACP2Setting.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ACP2Setting
 		static toObject(m: proto.ACP2Setting, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ACP2Setting {
@@ -102,6 +103,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ADVDeviceIdentity & proto.ADVDeviceIdentity.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ADVDeviceIdentity
 		static toObject(m: proto.ADVDeviceIdentity, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ADVDeviceIdentity {
@@ -136,6 +138,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ADVKeyIndexList & proto.ADVKeyIndexList.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ADVKeyIndexList
 		static toObject(m: proto.ADVKeyIndexList, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ADVKeyIndexList {
@@ -164,6 +167,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ADVSignedDeviceIdentity & proto.ADVSignedDeviceIdentity.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ADVSignedDeviceIdentity
 		static toObject(m: proto.ADVSignedDeviceIdentity, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ADVSignedDeviceIdentity {
@@ -190,6 +194,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ADVSignedDeviceIdentityHMAC & proto.ADVSignedDeviceIdentityHMAC.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ADVSignedDeviceIdentityHMAC
 		static toObject(m: proto.ADVSignedDeviceIdentityHMAC, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ADVSignedDeviceIdentityHMAC {
@@ -215,6 +220,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ADVSignedKeyIndexList & proto.ADVSignedKeyIndexList.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ADVSignedKeyIndexList
 		static toObject(m: proto.ADVSignedKeyIndexList, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ADVSignedKeyIndexList {
@@ -240,6 +246,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIHomeState & proto.AIHomeState.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIHomeState
 		static toObject(m: proto.AIHomeState, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIHomeState {
@@ -269,6 +276,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.AIHomeState.AIHomeOption & proto.AIHomeState.AIHomeOption.$Shape
 			static fromObject(d: { [k: string]: any }): proto.AIHomeState.AIHomeOption
 			static toObject(m: proto.AIHomeState.AIHomeOption, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AIHomeOption {
@@ -308,6 +316,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIMediaCollectionMessage & proto.AIMediaCollectionMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIMediaCollectionMessage
 		static toObject(m: proto.AIMediaCollectionMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIMediaCollectionMessage {
@@ -332,6 +341,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIMediaCollectionMetadata & proto.AIMediaCollectionMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIMediaCollectionMetadata
 		static toObject(m: proto.AIMediaCollectionMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIMediaCollectionMetadata {
@@ -355,6 +365,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIMetadataOperation & proto.AIMetadataOperation.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIMetadataOperation
 		static toObject(m: proto.AIMetadataOperation, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIMetadataOperation {
@@ -382,6 +393,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIProvenance & proto.AIProvenance.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIProvenance
 		static toObject(m: proto.AIProvenance, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIProvenance {
@@ -404,6 +416,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.AIProvenance.Metadata & proto.AIProvenance.Metadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.AIProvenance.Metadata
 			static toObject(m: proto.AIProvenance.Metadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace Metadata {
@@ -429,6 +442,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIQueryFanout & proto.AIQueryFanout.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIQueryFanout
 		static toObject(m: proto.AIQueryFanout, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIQueryFanout {
@@ -458,6 +472,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRegenerateMetadata & proto.AIRegenerateMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIRegenerateMetadata
 		static toObject(m: proto.AIRegenerateMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIRegenerateMetadata {
@@ -481,6 +496,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseCodeMetadata & proto.AIRichResponseCodeMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIRichResponseCodeMetadata
 		static toObject(m: proto.AIRichResponseCodeMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIRichResponseCodeMetadata {
@@ -503,6 +519,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseCodeMetadata.AIRichResponseCodeBlock & proto.AIRichResponseCodeMetadata.AIRichResponseCodeBlock.$Shape
 			static fromObject(d: { [k: string]: any }): proto.AIRichResponseCodeMetadata.AIRichResponseCodeBlock
 			static toObject(m: proto.AIRichResponseCodeMetadata.AIRichResponseCodeBlock, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AIRichResponseCodeBlock {
@@ -535,6 +552,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseContentItemsMetadata & proto.AIRichResponseContentItemsMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIRichResponseContentItemsMetadata
 		static toObject(m: proto.AIRichResponseContentItemsMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIRichResponseContentItemsMetadata {
@@ -561,6 +579,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseContentItemsMetadata.AIRichResponseContentItemMetadata & proto.AIRichResponseContentItemsMetadata.AIRichResponseContentItemMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.AIRichResponseContentItemsMetadata.AIRichResponseContentItemMetadata
 			static toObject(m: proto.AIRichResponseContentItemsMetadata.AIRichResponseContentItemMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AIRichResponseContentItemMetadata {
@@ -591,6 +610,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseContentItemsMetadata.AIRichResponseReelItem & proto.AIRichResponseContentItemsMetadata.AIRichResponseReelItem.$Shape
 			static fromObject(d: { [k: string]: any }): proto.AIRichResponseContentItemsMetadata.AIRichResponseReelItem
 			static toObject(m: proto.AIRichResponseContentItemsMetadata.AIRichResponseReelItem, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AIRichResponseReelItem {
@@ -623,6 +643,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseDynamicMetadata & proto.AIRichResponseDynamicMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIRichResponseDynamicMetadata
 		static toObject(m: proto.AIRichResponseDynamicMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIRichResponseDynamicMetadata {
@@ -653,6 +674,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseGridImageMetadata & proto.AIRichResponseGridImageMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIRichResponseGridImageMetadata
 		static toObject(m: proto.AIRichResponseGridImageMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIRichResponseGridImageMetadata {
@@ -677,6 +699,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseImageURL & proto.AIRichResponseImageURL.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIRichResponseImageURL
 		static toObject(m: proto.AIRichResponseImageURL, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIRichResponseImageURL {
@@ -703,6 +726,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseInlineImageMetadata & proto.AIRichResponseInlineImageMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIRichResponseInlineImageMetadata
 		static toObject(m: proto.AIRichResponseInlineImageMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIRichResponseInlineImageMetadata {
@@ -733,6 +757,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseLatexMetadata & proto.AIRichResponseLatexMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIRichResponseLatexMetadata
 		static toObject(m: proto.AIRichResponseLatexMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIRichResponseLatexMetadata {
@@ -762,6 +787,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseLatexMetadata.AIRichResponseLatexExpression & proto.AIRichResponseLatexMetadata.AIRichResponseLatexExpression.$Shape
 			static fromObject(d: { [k: string]: any }): proto.AIRichResponseLatexMetadata.AIRichResponseLatexExpression
 			static toObject(m: proto.AIRichResponseLatexMetadata.AIRichResponseLatexExpression, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AIRichResponseLatexExpression {
@@ -797,6 +823,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseMapMetadata & proto.AIRichResponseMapMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIRichResponseMapMetadata
 		static toObject(m: proto.AIRichResponseMapMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIRichResponseMapMetadata {
@@ -826,6 +853,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseMapMetadata.AIRichResponseMapAnnotation & proto.AIRichResponseMapMetadata.AIRichResponseMapAnnotation.$Shape
 			static fromObject(d: { [k: string]: any }): proto.AIRichResponseMapMetadata.AIRichResponseMapAnnotation
 			static toObject(m: proto.AIRichResponseMapMetadata.AIRichResponseMapAnnotation, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AIRichResponseMapAnnotation {
@@ -856,6 +884,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseMessage & proto.AIRichResponseMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIRichResponseMessage
 		static toObject(m: proto.AIRichResponseMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIRichResponseMessage {
@@ -901,6 +930,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseSubMessage & proto.AIRichResponseSubMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIRichResponseSubMessage
 		static toObject(m: proto.AIRichResponseSubMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIRichResponseSubMessage {
@@ -956,6 +986,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseTableMetadata & proto.AIRichResponseTableMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIRichResponseTableMetadata
 		static toObject(m: proto.AIRichResponseTableMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIRichResponseTableMetadata {
@@ -978,6 +1009,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseTableMetadata.AIRichResponseTableRow & proto.AIRichResponseTableMetadata.AIRichResponseTableRow.$Shape
 			static fromObject(d: { [k: string]: any }): proto.AIRichResponseTableMetadata.AIRichResponseTableRow
 			static toObject(m: proto.AIRichResponseTableMetadata.AIRichResponseTableRow, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AIRichResponseTableRow {
@@ -1001,6 +1033,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIRichResponseUnifiedResponse & proto.AIRichResponseUnifiedResponse.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIRichResponseUnifiedResponse
 		static toObject(m: proto.AIRichResponseUnifiedResponse, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIRichResponseUnifiedResponse {
@@ -1028,6 +1061,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AISubscriptionUpsellMetadata & proto.AISubscriptionUpsellMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AISubscriptionUpsellMetadata
 		static toObject(m: proto.AISubscriptionUpsellMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AISubscriptionUpsellMetadata {
@@ -1050,6 +1084,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AIThreadInfo & proto.AIThreadInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AIThreadInfo
 		static toObject(m: proto.AIThreadInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AIThreadInfo {
@@ -1072,6 +1107,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.AIThreadInfo.AIThreadClientInfo & proto.AIThreadInfo.AIThreadClientInfo.$Shape
 			static fromObject(d: { [k: string]: any }): proto.AIThreadInfo.AIThreadClientInfo
 			static toObject(m: proto.AIThreadInfo.AIThreadClientInfo, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AIThreadClientInfo {
@@ -1101,6 +1137,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.AIThreadInfo.AIThreadServerInfo & proto.AIThreadInfo.AIThreadServerInfo.$Shape
 			static fromObject(d: { [k: string]: any }): proto.AIThreadInfo.AIThreadServerInfo
 			static toObject(m: proto.AIThreadInfo.AIThreadServerInfo, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AIThreadServerInfo {
@@ -1127,6 +1164,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.Account & proto.Account.$Shape
 		static fromObject(d: { [k: string]: any }): proto.Account
 		static toObject(m: proto.Account, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace Account {
@@ -1160,6 +1198,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AccountLinkingOpaqueData & proto.AccountLinkingOpaqueData.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AccountLinkingOpaqueData
 		static toObject(m: proto.AccountLinkingOpaqueData, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AccountLinkingOpaqueData {
@@ -1185,6 +1224,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ActionLink & proto.ActionLink.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ActionLink
 		static toObject(m: proto.ActionLink, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ActionLink {
@@ -1210,6 +1250,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AutoDownloadSettings & proto.AutoDownloadSettings.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AutoDownloadSettings
 		static toObject(m: proto.AutoDownloadSettings, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AutoDownloadSettings {
@@ -1235,6 +1276,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.AvatarUserSettings & proto.AvatarUserSettings.$Shape
 		static fromObject(d: { [k: string]: any }): proto.AvatarUserSettings
 		static toObject(m: proto.AvatarUserSettings, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace AvatarUserSettings {
@@ -1258,6 +1300,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BizAIMetadataSync & proto.BizAIMetadataSync.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BizAIMetadataSync
 		static toObject(m: proto.BizAIMetadataSync, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BizAIMetadataSync {
@@ -1286,6 +1329,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.BizAIMetadataSync.ServerEvent & proto.BizAIMetadataSync.ServerEvent.$Shape
 			static fromObject(d: { [k: string]: any }): proto.BizAIMetadataSync.ServerEvent
 			static toObject(m: proto.BizAIMetadataSync.ServerEvent, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ServerEvent {
@@ -1314,6 +1358,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.BizAIMetadataSync.ServerEvent.AgentOnboardingStarted & proto.BizAIMetadataSync.ServerEvent.AgentOnboardingStarted.$Shape
 				static fromObject(d: { [k: string]: any }): proto.BizAIMetadataSync.ServerEvent.AgentOnboardingStarted
 				static toObject(m: proto.BizAIMetadataSync.ServerEvent.AgentOnboardingStarted, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace AgentOnboardingStarted {
@@ -1346,6 +1391,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BizAccountLinkInfo & proto.BizAccountLinkInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BizAccountLinkInfo
 		static toObject(m: proto.BizAccountLinkInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BizAccountLinkInfo {
@@ -1380,6 +1426,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BizAccountPayload & proto.BizAccountPayload.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BizAccountPayload
 		static toObject(m: proto.BizAccountPayload, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BizAccountPayload {
@@ -1409,6 +1456,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BizIdentityInfo & proto.BizIdentityInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BizIdentityInfo
 		static toObject(m: proto.BizIdentityInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BizIdentityInfo {
@@ -1452,6 +1500,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotAgeCollectionMetadata & proto.BotAgeCollectionMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotAgeCollectionMetadata
 		static toObject(m: proto.BotAgeCollectionMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotAgeCollectionMetadata {
@@ -1480,6 +1529,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotAgentDeepLinkMetadata & proto.BotAgentDeepLinkMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotAgentDeepLinkMetadata
 		static toObject(m: proto.BotAgentDeepLinkMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotAgentDeepLinkMetadata {
@@ -1502,6 +1552,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotAgentMetadata & proto.BotAgentMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotAgentMetadata
 		static toObject(m: proto.BotAgentMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotAgentMetadata {
@@ -1523,6 +1574,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotCapabilityMetadata & proto.BotCapabilityMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotCapabilityMetadata
 		static toObject(m: proto.BotCapabilityMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotCapabilityMetadata {
@@ -1638,6 +1690,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotCommandMetadata & proto.BotCommandMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotCommandMetadata
 		static toObject(m: proto.BotCommandMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotCommandMetadata {
@@ -1661,6 +1714,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotDocumentMessageMetadata & proto.BotDocumentMessageMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotDocumentMessageMetadata
 		static toObject(m: proto.BotDocumentMessageMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotDocumentMessageMetadata {
@@ -1692,6 +1746,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotFeedbackMessage & proto.BotFeedbackMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotFeedbackMessage
 		static toObject(m: proto.BotFeedbackMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotFeedbackMessage {
@@ -1761,6 +1816,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.BotFeedbackMessage.SideBySideSurveyMetadata & proto.BotFeedbackMessage.SideBySideSurveyMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.BotFeedbackMessage.SideBySideSurveyMetadata
 			static toObject(m: proto.BotFeedbackMessage.SideBySideSurveyMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SideBySideSurveyMetadata {
@@ -1791,6 +1847,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.BotFeedbackMessage.SideBySideSurveyMetadata.SideBySideSurveyAnalyticsData & proto.BotFeedbackMessage.SideBySideSurveyMetadata.SideBySideSurveyAnalyticsData.$Shape
 				static fromObject(d: { [k: string]: any }): proto.BotFeedbackMessage.SideBySideSurveyMetadata.SideBySideSurveyAnalyticsData
 				static toObject(m: proto.BotFeedbackMessage.SideBySideSurveyMetadata.SideBySideSurveyAnalyticsData, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace SideBySideSurveyAnalyticsData {
@@ -1822,6 +1879,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData & proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.$Shape
 				static fromObject(d: { [k: string]: any }): proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData
 				static toObject(m: proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace SidebySideSurveyMetaAiAnalyticsData {
@@ -1850,6 +1908,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyAbandonEventData & proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyAbandonEventData.$Shape
 					static fromObject(d: { [k: string]: any }): proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyAbandonEventData
 					static toObject(m: proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyAbandonEventData, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace SideBySideSurveyAbandonEventData {
@@ -1872,6 +1931,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCTAClickEventData & proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCTAClickEventData.$Shape
 					static fromObject(d: { [k: string]: any }): proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCTAClickEventData
 					static toObject(m: proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCTAClickEventData, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace SideBySideSurveyCTAClickEventData {
@@ -1894,6 +1954,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCTAImpressionEventData & proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCTAImpressionEventData.$Shape
 					static fromObject(d: { [k: string]: any }): proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCTAImpressionEventData
 					static toObject(m: proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCTAImpressionEventData, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace SideBySideSurveyCTAImpressionEventData {
@@ -1914,6 +1975,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCardImpressionEventData & proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCardImpressionEventData.$Shape
 					static fromObject(d: { [k: string]: any }): proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCardImpressionEventData
 					static toObject(m: proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCardImpressionEventData, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace SideBySideSurveyCardImpressionEventData {
@@ -1935,6 +1997,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyResponseEventData & proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyResponseEventData.$Shape
 					static fromObject(d: { [k: string]: any }): proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyResponseEventData
 					static toObject(m: proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyResponseEventData, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace SideBySideSurveyResponseEventData {
@@ -1960,6 +2023,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotGroupMetadata & proto.BotGroupMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotGroupMetadata
 		static toObject(m: proto.BotGroupMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotGroupMetadata {
@@ -1981,6 +2045,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotGroupParticipantMetadata & proto.BotGroupParticipantMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotGroupParticipantMetadata
 		static toObject(m: proto.BotGroupParticipantMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotGroupParticipantMetadata {
@@ -2002,6 +2067,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotHistoryShareMetadata & proto.BotHistoryShareMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotHistoryShareMetadata
 		static toObject(m: proto.BotHistoryShareMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotHistoryShareMetadata {
@@ -2024,6 +2090,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotImagineMetadata & proto.BotImagineMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotImagineMetadata
 		static toObject(m: proto.BotImagineMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotImagineMetadata {
@@ -2055,6 +2122,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotInfrastructureDiagnostics & proto.BotInfrastructureDiagnostics.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotInfrastructureDiagnostics
 		static toObject(m: proto.BotInfrastructureDiagnostics, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotInfrastructureDiagnostics {
@@ -2083,6 +2151,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotInterjectionMetadata & proto.BotInterjectionMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotInterjectionMetadata
 		static toObject(m: proto.BotInterjectionMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotInterjectionMetadata {
@@ -2105,6 +2174,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotLinkedAccount & proto.BotLinkedAccount.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotLinkedAccount
 		static toObject(m: proto.BotLinkedAccount, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotLinkedAccount {
@@ -2131,6 +2201,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotLinkedAccountsMetadata & proto.BotLinkedAccountsMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotLinkedAccountsMetadata
 		static toObject(m: proto.BotLinkedAccountsMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotLinkedAccountsMetadata {
@@ -2160,6 +2231,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotMediaMetadata & proto.BotMediaMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotMediaMetadata
 		static toObject(m: proto.BotMediaMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotMediaMetadata {
@@ -2193,6 +2265,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotMemoryFact & proto.BotMemoryFact.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotMemoryFact
 		static toObject(m: proto.BotMemoryFact, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotMemoryFact {
@@ -2217,6 +2290,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotMemoryMetadata & proto.BotMemoryMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotMemoryMetadata
 		static toObject(m: proto.BotMemoryMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotMemoryMetadata {
@@ -2240,6 +2314,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotMemuMetadata & proto.BotMemuMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotMemuMetadata
 		static toObject(m: proto.BotMemuMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotMemuMetadata {
@@ -2262,6 +2337,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotMessageOrigin & proto.BotMessageOrigin.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotMessageOrigin
 		static toObject(m: proto.BotMessageOrigin, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotMessageOrigin {
@@ -2288,6 +2364,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotMessageOriginMetadata & proto.BotMessageOriginMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotMessageOriginMetadata
 		static toObject(m: proto.BotMessageOriginMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotMessageOriginMetadata {
@@ -2310,6 +2387,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotMessageSharingInfo & proto.BotMessageSharingInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotMessageSharingInfo
 		static toObject(m: proto.BotMessageSharingInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotMessageSharingInfo {
@@ -2376,6 +2454,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotMetadata & proto.BotMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotMetadata
 		static toObject(m: proto.BotMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotMetadata {
@@ -2497,6 +2576,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotMetricsMetadata & proto.BotMetricsMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotMetricsMetadata
 		static toObject(m: proto.BotMetricsMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotMetricsMetadata {
@@ -2528,6 +2608,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotModeSelectionMetadata & proto.BotModeSelectionMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotModeSelectionMetadata
 		static toObject(m: proto.BotModeSelectionMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotModeSelectionMetadata {
@@ -2556,6 +2637,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotModelMetadata & proto.BotModelMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotModelMetadata
 		static toObject(m: proto.BotModelMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotModelMetadata {
@@ -2600,6 +2682,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotPluginMetadata & proto.BotPluginMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotPluginMetadata
 		static toObject(m: proto.BotPluginMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotPluginMetadata {
@@ -2645,6 +2728,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotProgressIndicatorMetadata & proto.BotProgressIndicatorMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotProgressIndicatorMetadata
 		static toObject(m: proto.BotProgressIndicatorMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotProgressIndicatorMetadata {
@@ -2673,6 +2757,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata & proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata
 			static toObject(m: proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BotPlanningStepMetadata {
@@ -2702,6 +2787,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.BotPlanningSearchSourceMetadata & proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.BotPlanningSearchSourceMetadata.$Shape
 				static fromObject(d: { [k: string]: any }): proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.BotPlanningSearchSourceMetadata
 				static toObject(m: proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.BotPlanningSearchSourceMetadata, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace BotPlanningSearchSourceMetadata {
@@ -2728,6 +2814,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.BotPlanningSearchSourcesMetadata & proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.BotPlanningSearchSourcesMetadata.$Shape
 				static fromObject(d: { [k: string]: any }): proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.BotPlanningSearchSourcesMetadata
 				static toObject(m: proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.BotPlanningSearchSourcesMetadata, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace BotPlanningSearchSourcesMetadata {
@@ -2759,6 +2846,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.BotPlanningStepSectionMetadata & proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.BotPlanningStepSectionMetadata.$Shape
 				static fromObject(d: { [k: string]: any }): proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.BotPlanningStepSectionMetadata
 				static toObject(m: proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.BotPlanningStepSectionMetadata, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace BotPlanningStepSectionMetadata {
@@ -2797,6 +2885,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotPromotionMessageMetadata & proto.BotPromotionMessageMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotPromotionMessageMetadata
 		static toObject(m: proto.BotPromotionMessageMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotPromotionMessageMetadata {
@@ -2825,6 +2914,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotPromptSuggestion & proto.BotPromptSuggestion.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotPromptSuggestion
 		static toObject(m: proto.BotPromptSuggestion, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotPromptSuggestion {
@@ -2847,6 +2937,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotPromptSuggestions & proto.BotPromptSuggestions.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotPromptSuggestions
 		static toObject(m: proto.BotPromptSuggestions, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotPromptSuggestions {
@@ -2868,6 +2959,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotPttPromptMetadata & proto.BotPttPromptMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotPttPromptMetadata
 		static toObject(m: proto.BotPttPromptMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotPttPromptMetadata {
@@ -2889,6 +2981,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotQuotaMetadata & proto.BotQuotaMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotQuotaMetadata
 		static toObject(m: proto.BotQuotaMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotQuotaMetadata {
@@ -2911,6 +3004,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.BotQuotaMetadata.BotFeatureQuotaMetadata & proto.BotQuotaMetadata.BotFeatureQuotaMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.BotQuotaMetadata.BotFeatureQuotaMetadata
 			static toObject(m: proto.BotQuotaMetadata.BotFeatureQuotaMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BotFeatureQuotaMetadata {
@@ -2943,6 +3037,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotReminderMetadata & proto.BotReminderMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotReminderMetadata
 		static toObject(m: proto.BotReminderMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotReminderMetadata {
@@ -2982,6 +3077,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotRenderingConfigMetadata & proto.BotRenderingConfigMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotRenderingConfigMetadata
 		static toObject(m: proto.BotRenderingConfigMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotRenderingConfigMetadata {
@@ -3004,6 +3100,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotRenderingMetadata & proto.BotRenderingMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotRenderingMetadata
 		static toObject(m: proto.BotRenderingMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotRenderingMetadata {
@@ -3025,6 +3122,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.BotRenderingMetadata.Keyword & proto.BotRenderingMetadata.Keyword.$Shape
 			static fromObject(d: { [k: string]: any }): proto.BotRenderingMetadata.Keyword
 			static toObject(m: proto.BotRenderingMetadata.Keyword, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace Keyword {
@@ -3049,6 +3147,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotResolvedToolCallMetadata & proto.BotResolvedToolCallMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotResolvedToolCallMetadata
 		static toObject(m: proto.BotResolvedToolCallMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotResolvedToolCallMetadata {
@@ -3072,6 +3171,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotSessionMetadata & proto.BotSessionMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotSessionMetadata
 		static toObject(m: proto.BotSessionMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotSessionMetadata {
@@ -3104,6 +3204,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotSignatureVerificationMetadata & proto.BotSignatureVerificationMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotSignatureVerificationMetadata
 		static toObject(m: proto.BotSignatureVerificationMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotSignatureVerificationMetadata {
@@ -3129,6 +3230,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotSignatureVerificationUseCaseProof & proto.BotSignatureVerificationUseCaseProof.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotSignatureVerificationUseCaseProof
 		static toObject(m: proto.BotSignatureVerificationUseCaseProof, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotSignatureVerificationUseCaseProof {
@@ -3162,6 +3264,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.BotSignatureVerificationUseCaseProof.CertificateSKI & proto.BotSignatureVerificationUseCaseProof.CertificateSKI.$Shape
 			static fromObject(d: { [k: string]: any }): proto.BotSignatureVerificationUseCaseProof.CertificateSKI
 			static toObject(m: proto.BotSignatureVerificationUseCaseProof.CertificateSKI, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CertificateSKI {
@@ -3185,6 +3288,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotSourcesMetadata & proto.BotSourcesMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotSourcesMetadata
 		static toObject(m: proto.BotSourcesMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotSourcesMetadata {
@@ -3211,6 +3315,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.BotSourcesMetadata.BotSourceItem & proto.BotSourcesMetadata.BotSourceItem.$Shape
 			static fromObject(d: { [k: string]: any }): proto.BotSourcesMetadata.BotSourceItem
 			static toObject(m: proto.BotSourcesMetadata.BotSourceItem, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BotSourceItem {
@@ -3249,6 +3354,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotSuggestedPromptMetadata & proto.BotSuggestedPromptMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotSuggestedPromptMetadata
 		static toObject(m: proto.BotSuggestedPromptMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotSuggestedPromptMetadata {
@@ -3274,6 +3380,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.BotUnifiedResponseMutation & proto.BotUnifiedResponseMutation.$Shape
 		static fromObject(d: { [k: string]: any }): proto.BotUnifiedResponseMutation
 		static toObject(m: proto.BotUnifiedResponseMutation, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace BotUnifiedResponseMutation {
@@ -3297,6 +3404,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.BotUnifiedResponseMutation.MediaDetailsMetadata & proto.BotUnifiedResponseMutation.MediaDetailsMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.BotUnifiedResponseMutation.MediaDetailsMetadata
 			static toObject(m: proto.BotUnifiedResponseMutation.MediaDetailsMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MediaDetailsMetadata {
@@ -3321,6 +3429,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.BotUnifiedResponseMutation.SideBySideMetadata & proto.BotUnifiedResponseMutation.SideBySideMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.BotUnifiedResponseMutation.SideBySideMetadata
 			static toObject(m: proto.BotUnifiedResponseMutation.SideBySideMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SideBySideMetadata {
@@ -3358,6 +3467,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.CallLogRecord & proto.CallLogRecord.$Shape
 		static fromObject(d: { [k: string]: any }): proto.CallLogRecord
 		static toObject(m: proto.CallLogRecord, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace CallLogRecord {
@@ -3410,6 +3520,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.CallLogRecord.GuestInfo & proto.CallLogRecord.GuestInfo.$Shape
 			static fromObject(d: { [k: string]: any }): proto.CallLogRecord.GuestInfo
 			static toObject(m: proto.CallLogRecord.GuestInfo, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace GuestInfo {
@@ -3433,6 +3544,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.CallLogRecord.ParticipantInfo & proto.CallLogRecord.ParticipantInfo.$Shape
 			static fromObject(d: { [k: string]: any }): proto.CallLogRecord.ParticipantInfo
 			static toObject(m: proto.CallLogRecord.ParticipantInfo, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ParticipantInfo {
@@ -3464,6 +3576,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.CertChain & proto.CertChain.$Shape
 		static fromObject(d: { [k: string]: any }): proto.CertChain
 		static toObject(m: proto.CertChain, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace CertChain {
@@ -3486,6 +3599,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.CertChain.NoiseCertificate & proto.CertChain.NoiseCertificate.$Shape
 			static fromObject(d: { [k: string]: any }): proto.CertChain.NoiseCertificate
 			static toObject(m: proto.CertChain.NoiseCertificate, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace NoiseCertificate {
@@ -3511,6 +3625,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.CertChain.NoiseCertificate.Details & proto.CertChain.NoiseCertificate.Details.$Shape
 				static fromObject(d: { [k: string]: any }): proto.CertChain.NoiseCertificate.Details
 				static toObject(m: proto.CertChain.NoiseCertificate.Details, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Details {
@@ -3539,6 +3654,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ChatLockSettings & proto.ChatLockSettings.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ChatLockSettings
 		static toObject(m: proto.ChatLockSettings, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ChatLockSettings {
@@ -3565,6 +3681,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ChatRowOpaqueData & proto.ChatRowOpaqueData.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ChatRowOpaqueData
 		static toObject(m: proto.ChatRowOpaqueData, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ChatRowOpaqueData {
@@ -3589,6 +3706,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ChatRowOpaqueData.DraftMessage & proto.ChatRowOpaqueData.DraftMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ChatRowOpaqueData.DraftMessage
 			static toObject(m: proto.ChatRowOpaqueData.DraftMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace DraftMessage {
@@ -3624,6 +3742,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.ChatRowOpaqueData.DraftMessage.CtwaContextData & proto.ChatRowOpaqueData.DraftMessage.CtwaContextData.$Shape
 				static fromObject(d: { [k: string]: any }): proto.ChatRowOpaqueData.DraftMessage.CtwaContextData
 				static toObject(m: proto.ChatRowOpaqueData.DraftMessage.CtwaContextData, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace CtwaContextData {
@@ -3664,6 +3783,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.ChatRowOpaqueData.DraftMessage.CtwaContextLinkData & proto.ChatRowOpaqueData.DraftMessage.CtwaContextLinkData.$Shape
 				static fromObject(d: { [k: string]: any }): proto.ChatRowOpaqueData.DraftMessage.CtwaContextLinkData
 				static toObject(m: proto.ChatRowOpaqueData.DraftMessage.CtwaContextLinkData, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace CtwaContextLinkData {
@@ -3693,6 +3813,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.Citation & proto.Citation.$Shape
 		static fromObject(d: { [k: string]: any }): proto.Citation
 		static toObject(m: proto.Citation, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace Citation {
@@ -3724,6 +3845,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ClientPairingProps & proto.ClientPairingProps.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ClientPairingProps
 		static toObject(m: proto.ClientPairingProps, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ClientPairingProps {
@@ -3789,6 +3911,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ClientPayload & proto.ClientPayload.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ClientPayload
 		static toObject(m: proto.ClientPayload, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ClientPayload {
@@ -3877,6 +4000,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ClientPayload.DNSSource & proto.ClientPayload.DNSSource.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ClientPayload.DNSSource
 			static toObject(m: proto.ClientPayload.DNSSource, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace DNSSource {
@@ -3916,6 +4040,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ClientPayload.DevicePairingRegistrationData & proto.ClientPayload.DevicePairingRegistrationData.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ClientPayload.DevicePairingRegistrationData
 			static toObject(m: proto.ClientPayload.DevicePairingRegistrationData, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace DevicePairingRegistrationData {
@@ -3950,6 +4075,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ClientPayload.IntegrationAttestation & proto.ClientPayload.IntegrationAttestation.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ClientPayload.IntegrationAttestation
 			static toObject(m: proto.ClientPayload.IntegrationAttestation, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace IntegrationAttestation {
@@ -3974,6 +4100,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ClientPayload.InteropData & proto.ClientPayload.InteropData.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ClientPayload.InteropData
 			static toObject(m: proto.ClientPayload.InteropData, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace InteropData {
@@ -4024,6 +4151,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ClientPayload.UserAgent & proto.ClientPayload.UserAgent.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ClientPayload.UserAgent
 			static toObject(m: proto.ClientPayload.UserAgent, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace UserAgent {
@@ -4064,6 +4192,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.ClientPayload.UserAgent.AppVersion & proto.ClientPayload.UserAgent.AppVersion.$Shape
 				static fromObject(d: { [k: string]: any }): proto.ClientPayload.UserAgent.AppVersion
 				static toObject(m: proto.ClientPayload.UserAgent.AppVersion, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace AppVersion {
@@ -4161,6 +4290,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ClientPayload.WebInfo & proto.ClientPayload.WebInfo.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ClientPayload.WebInfo
 			static toObject(m: proto.ClientPayload.WebInfo, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace WebInfo {
@@ -4204,6 +4334,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.ClientPayload.WebInfo.WebdPayload & proto.ClientPayload.WebInfo.WebdPayload.$Shape
 				static fromObject(d: { [k: string]: any }): proto.ClientPayload.WebInfo.WebdPayload
 				static toObject(m: proto.ClientPayload.WebInfo.WebdPayload, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace WebdPayload {
@@ -4237,6 +4368,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.CoexStateSync & proto.CoexStateSync.$Shape
 		static fromObject(d: { [k: string]: any }): proto.CoexStateSync
 		static toObject(m: proto.CoexStateSync, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace CoexStateSync {
@@ -4258,6 +4390,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.CoexStateSync.CollectionMutations & proto.CoexStateSync.CollectionMutations.$Shape
 			static fromObject(d: { [k: string]: any }): proto.CoexStateSync.CollectionMutations
 			static toObject(m: proto.CoexStateSync.CollectionMutations, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CollectionMutations {
@@ -4283,6 +4416,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.CoexStateSync.Mutation & proto.CoexStateSync.Mutation.$Shape
 			static fromObject(d: { [k: string]: any }): proto.CoexStateSync.Mutation
 			static toObject(m: proto.CoexStateSync.Mutation, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace Mutation {
@@ -4318,6 +4452,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.CombinedFingerprint & proto.CombinedFingerprint.$Shape
 		static fromObject(d: { [k: string]: any }): proto.CombinedFingerprint
 		static toObject(m: proto.CombinedFingerprint, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace CombinedFingerprint {
@@ -4342,6 +4477,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.CommentMetadata & proto.CommentMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.CommentMetadata
 		static toObject(m: proto.CommentMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace CommentMetadata {
@@ -4364,6 +4500,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.CompanionCommitment & proto.CompanionCommitment.$Shape
 		static fromObject(d: { [k: string]: any }): proto.CompanionCommitment
 		static toObject(m: proto.CompanionCommitment, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace CompanionCommitment {
@@ -4387,6 +4524,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.CompanionEphemeralIdentity & proto.CompanionEphemeralIdentity.$Shape
 		static fromObject(d: { [k: string]: any }): proto.CompanionEphemeralIdentity
 		static toObject(m: proto.CompanionEphemeralIdentity, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace CompanionEphemeralIdentity {
@@ -4410,6 +4548,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.Config & proto.Config.$Shape
 		static fromObject(d: { [k: string]: any }): proto.Config
 		static toObject(m: proto.Config, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace Config {
@@ -4500,6 +4639,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo & proto.ContextInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ContextInfo
 		static toObject(m: proto.ContextInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ContextInfo {
@@ -4664,6 +4804,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.AdReplyInfo & proto.ContextInfo.AdReplyInfo.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ContextInfo.AdReplyInfo
 			static toObject(m: proto.ContextInfo.AdReplyInfo, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AdReplyInfo {
@@ -4698,6 +4839,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.BusinessInteractionPills & proto.ContextInfo.BusinessInteractionPills.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ContextInfo.BusinessInteractionPills
 			static toObject(m: proto.ContextInfo.BusinessInteractionPills, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BusinessInteractionPills {
@@ -4732,6 +4874,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.BusinessInteractionPills.Pill & proto.ContextInfo.BusinessInteractionPills.Pill.$Shape
 				static fromObject(d: { [k: string]: any }): proto.ContextInfo.BusinessInteractionPills.Pill
 				static toObject(m: proto.ContextInfo.BusinessInteractionPills.Pill, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Pill {
@@ -4770,6 +4913,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.BusinessInteractionPills.SignedPayload & proto.ContextInfo.BusinessInteractionPills.SignedPayload.$Shape
 				static fromObject(d: { [k: string]: any }): proto.ContextInfo.BusinessInteractionPills.SignedPayload
 				static toObject(m: proto.ContextInfo.BusinessInteractionPills.SignedPayload, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace SignedPayload {
@@ -4795,6 +4939,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.BusinessInteractionPills.UnauthenticatedBusinessMetadata & proto.ContextInfo.BusinessInteractionPills.UnauthenticatedBusinessMetadata.$Shape
 				static fromObject(d: { [k: string]: any }): proto.ContextInfo.BusinessInteractionPills.UnauthenticatedBusinessMetadata
 				static toObject(m: proto.ContextInfo.BusinessInteractionPills.UnauthenticatedBusinessMetadata, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace UnauthenticatedBusinessMetadata {
@@ -4820,6 +4965,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.BusinessMessageForwardInfo & proto.ContextInfo.BusinessMessageForwardInfo.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ContextInfo.BusinessMessageForwardInfo
 			static toObject(m: proto.ContextInfo.BusinessMessageForwardInfo, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BusinessMessageForwardInfo {
@@ -4849,6 +4995,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.DataSharingContext & proto.ContextInfo.DataSharingContext.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ContextInfo.DataSharingContext
 			static toObject(m: proto.ContextInfo.DataSharingContext, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace DataSharingContext {
@@ -4880,6 +5027,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.DataSharingContext.Parameters & proto.ContextInfo.DataSharingContext.Parameters.$Shape
 				static fromObject(d: { [k: string]: any }): proto.ContextInfo.DataSharingContext.Parameters
 				static toObject(m: proto.ContextInfo.DataSharingContext.Parameters, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Parameters {
@@ -4946,6 +5094,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.ExternalAdReplyInfo & proto.ContextInfo.ExternalAdReplyInfo.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ContextInfo.ExternalAdReplyInfo
 			static toObject(m: proto.ContextInfo.ExternalAdReplyInfo, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ExternalAdReplyInfo {
@@ -5020,6 +5169,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.FeatureEligibilities & proto.ContextInfo.FeatureEligibilities.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ContextInfo.FeatureEligibilities
 			static toObject(m: proto.ContextInfo.FeatureEligibilities, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace FeatureEligibilities {
@@ -5058,6 +5208,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.ForwardedNewsletterMessageInfo & proto.ContextInfo.ForwardedNewsletterMessageInfo.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ContextInfo.ForwardedNewsletterMessageInfo
 			static toObject(m: proto.ContextInfo.ForwardedNewsletterMessageInfo, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ForwardedNewsletterMessageInfo {
@@ -5089,6 +5240,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.InstagramThreadLink & proto.ContextInfo.InstagramThreadLink.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ContextInfo.InstagramThreadLink
 			static toObject(m: proto.ContextInfo.InstagramThreadLink, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace InstagramThreadLink {
@@ -5127,6 +5279,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.PartiallySelectedContent & proto.ContextInfo.PartiallySelectedContent.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ContextInfo.PartiallySelectedContent
 			static toObject(m: proto.ContextInfo.PartiallySelectedContent, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PartiallySelectedContent {
@@ -5150,6 +5303,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.QuestionReplyQuotedMessage & proto.ContextInfo.QuestionReplyQuotedMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ContextInfo.QuestionReplyQuotedMessage
 			static toObject(m: proto.ContextInfo.QuestionReplyQuotedMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace QuestionReplyQuotedMessage {
@@ -5192,6 +5346,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.StatusAudienceMetadata & proto.ContextInfo.StatusAudienceMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ContextInfo.StatusAudienceMetadata
 			static toObject(m: proto.ContextInfo.StatusAudienceMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace StatusAudienceMetadata {
@@ -5231,6 +5386,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.ContextInfo.UTMInfo & proto.ContextInfo.UTMInfo.$Shape
 			static fromObject(d: { [k: string]: any }): proto.ContextInfo.UTMInfo
 			static toObject(m: proto.ContextInfo.UTMInfo, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace UTMInfo {
@@ -5322,6 +5478,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.Conversation & proto.Conversation.$Shape
 		static fromObject(d: { [k: string]: any }): proto.Conversation
 		static toObject(m: proto.Conversation, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace Conversation {
@@ -5507,6 +5664,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceCapabilities & proto.DeviceCapabilities.$Shape
 		static fromObject(d: { [k: string]: any }): proto.DeviceCapabilities
 		static toObject(m: proto.DeviceCapabilities, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace DeviceCapabilities {
@@ -5541,6 +5699,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceCapabilities.AiFbidMigration & proto.DeviceCapabilities.AiFbidMigration.$Shape
 			static fromObject(d: { [k: string]: any }): proto.DeviceCapabilities.AiFbidMigration
 			static toObject(m: proto.DeviceCapabilities.AiFbidMigration, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AiFbidMigration {
@@ -5563,6 +5722,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceCapabilities.AiThread & proto.DeviceCapabilities.AiThread.$Shape
 			static fromObject(d: { [k: string]: any }): proto.DeviceCapabilities.AiThread
 			static toObject(m: proto.DeviceCapabilities.AiThread, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AiThread {
@@ -5589,6 +5749,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceCapabilities.BizAiSettingsSync & proto.DeviceCapabilities.BizAiSettingsSync.$Shape
 			static fromObject(d: { [k: string]: any }): proto.DeviceCapabilities.BizAiSettingsSync
 			static toObject(m: proto.DeviceCapabilities.BizAiSettingsSync, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BizAiSettingsSync {
@@ -5610,6 +5771,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceCapabilities.BizAiWebOnboarding & proto.DeviceCapabilities.BizAiWebOnboarding.$Shape
 			static fromObject(d: { [k: string]: any }): proto.DeviceCapabilities.BizAiWebOnboarding
 			static toObject(m: proto.DeviceCapabilities.BizAiWebOnboarding, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BizAiWebOnboarding {
@@ -5636,6 +5798,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceCapabilities.BusinessBroadcast & proto.DeviceCapabilities.BusinessBroadcast.$Shape
 			static fromObject(d: { [k: string]: any }): proto.DeviceCapabilities.BusinessBroadcast
 			static toObject(m: proto.DeviceCapabilities.BusinessBroadcast, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BusinessBroadcast {
@@ -5667,6 +5830,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceCapabilities.ContactRefresh & proto.DeviceCapabilities.ContactRefresh.$Shape
 			static fromObject(d: { [k: string]: any }): proto.DeviceCapabilities.ContactRefresh
 			static toObject(m: proto.DeviceCapabilities.ContactRefresh, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ContactRefresh {
@@ -5688,6 +5852,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceCapabilities.HostWriteMutationSupport & proto.DeviceCapabilities.HostWriteMutationSupport.$Shape
 			static fromObject(d: { [k: string]: any }): proto.DeviceCapabilities.HostWriteMutationSupport
 			static toObject(m: proto.DeviceCapabilities.HostWriteMutationSupport, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace HostWriteMutationSupport {
@@ -5709,6 +5874,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceCapabilities.LIDMigration & proto.DeviceCapabilities.LIDMigration.$Shape
 			static fromObject(d: { [k: string]: any }): proto.DeviceCapabilities.LIDMigration
 			static toObject(m: proto.DeviceCapabilities.LIDMigration, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace LIDMigration {
@@ -5737,6 +5903,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceCapabilities.NewsletterChatsMigration & proto.DeviceCapabilities.NewsletterChatsMigration.$Shape
 			static fromObject(d: { [k: string]: any }): proto.DeviceCapabilities.NewsletterChatsMigration
 			static toObject(m: proto.DeviceCapabilities.NewsletterChatsMigration, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace NewsletterChatsMigration {
@@ -5760,6 +5927,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceCapabilities.PhoneNumberSharing & proto.DeviceCapabilities.PhoneNumberSharing.$Shape
 			static fromObject(d: { [k: string]: any }): proto.DeviceCapabilities.PhoneNumberSharing
 			static toObject(m: proto.DeviceCapabilities.PhoneNumberSharing, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PhoneNumberSharing {
@@ -5781,6 +5949,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceCapabilities.ReverseHistorySync & proto.DeviceCapabilities.ReverseHistorySync.$Shape
 			static fromObject(d: { [k: string]: any }): proto.DeviceCapabilities.ReverseHistorySync
 			static toObject(m: proto.DeviceCapabilities.ReverseHistorySync, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ReverseHistorySync {
@@ -5806,6 +5975,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceCapabilities.UserHasAvatar & proto.DeviceCapabilities.UserHasAvatar.$Shape
 			static fromObject(d: { [k: string]: any }): proto.DeviceCapabilities.UserHasAvatar
 			static toObject(m: proto.DeviceCapabilities.UserHasAvatar, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace UserHasAvatar {
@@ -5829,6 +5999,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceConsistencyCodeMessage & proto.DeviceConsistencyCodeMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.DeviceConsistencyCodeMessage
 		static toObject(m: proto.DeviceConsistencyCodeMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace DeviceConsistencyCodeMessage {
@@ -5858,6 +6029,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceListMetadata & proto.DeviceListMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.DeviceListMetadata
 		static toObject(m: proto.DeviceListMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace DeviceListMetadata {
@@ -5891,6 +6063,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceProps & proto.DeviceProps.$Shape
 		static fromObject(d: { [k: string]: any }): proto.DeviceProps
 		static toObject(m: proto.DeviceProps, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace DeviceProps {
@@ -5920,6 +6093,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceProps.AppVersion & proto.DeviceProps.AppVersion.$Shape
 			static fromObject(d: { [k: string]: any }): proto.DeviceProps.AppVersion
 			static toObject(m: proto.DeviceProps.AppVersion, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AppVersion {
@@ -5971,6 +6145,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.DeviceProps.HistorySyncConfig & proto.DeviceProps.HistorySyncConfig.$Shape
 			static fromObject(d: { [k: string]: any }): proto.DeviceProps.HistorySyncConfig
 			static toObject(m: proto.DeviceProps.HistorySyncConfig, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace HistorySyncConfig {
@@ -6055,6 +6230,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.DisappearingMode & proto.DisappearingMode.$Shape
 		static fromObject(d: { [k: string]: any }): proto.DisappearingMode
 		static toObject(m: proto.DisappearingMode, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace DisappearingMode {
@@ -6095,6 +6271,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.EmbeddedContent & proto.EmbeddedContent.$Shape
 		static fromObject(d: { [k: string]: any }): proto.EmbeddedContent
 		static toObject(m: proto.EmbeddedContent, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace EmbeddedContent {
@@ -6125,6 +6302,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.EmbeddedMessage & proto.EmbeddedMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.EmbeddedMessage
 		static toObject(m: proto.EmbeddedMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace EmbeddedMessage {
@@ -6164,6 +6342,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.EmbeddedMusic & proto.EmbeddedMusic.$Shape
 		static fromObject(d: { [k: string]: any }): proto.EmbeddedMusic
 		static toObject(m: proto.EmbeddedMusic, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace EmbeddedMusic {
@@ -6199,6 +6378,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.EncryptedPairingRequest & proto.EncryptedPairingRequest.$Shape
 		static fromObject(d: { [k: string]: any }): proto.EncryptedPairingRequest
 		static toObject(m: proto.EncryptedPairingRequest, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace EncryptedPairingRequest {
@@ -6222,6 +6402,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.EphemeralSetting & proto.EphemeralSetting.$Shape
 		static fromObject(d: { [k: string]: any }): proto.EphemeralSetting
 		static toObject(m: proto.EphemeralSetting, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace EphemeralSetting {
@@ -6244,6 +6425,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.EventAdditionalMetadata & proto.EventAdditionalMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.EventAdditionalMetadata
 		static toObject(m: proto.EventAdditionalMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace EventAdditionalMetadata {
@@ -6269,6 +6451,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.EventInviteAdditionalMetadata & proto.EventInviteAdditionalMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.EventInviteAdditionalMetadata
 		static toObject(m: proto.EventInviteAdditionalMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace EventInviteAdditionalMetadata {
@@ -6311,6 +6494,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.EventResponse & proto.EventResponse.$Shape
 		static fromObject(d: { [k: string]: any }): proto.EventResponse
 		static toObject(m: proto.EventResponse, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace EventResponse {
@@ -6336,6 +6520,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ExitCode & proto.ExitCode.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ExitCode
 		static toObject(m: proto.ExitCode, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ExitCode {
@@ -6363,6 +6548,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ExternalBlobReference & proto.ExternalBlobReference.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ExternalBlobReference
 		static toObject(m: proto.ExternalBlobReference, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ExternalBlobReference {
@@ -6392,6 +6578,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.Field & proto.Field.$Shape
 		static fromObject(d: { [k: string]: any }): proto.Field
 		static toObject(m: proto.Field, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace Field {
@@ -6421,6 +6608,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.FingerprintData & proto.FingerprintData.$Shape
 		static fromObject(d: { [k: string]: any }): proto.FingerprintData
 		static toObject(m: proto.FingerprintData, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace FingerprintData {
@@ -6449,6 +6637,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ForwardedAIBotMessageInfo & proto.ForwardedAIBotMessageInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ForwardedAIBotMessageInfo
 		static toObject(m: proto.ForwardedAIBotMessageInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ForwardedAIBotMessageInfo {
@@ -6491,6 +6680,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GlobalSettings & proto.GlobalSettings.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GlobalSettings
 		static toObject(m: proto.GlobalSettings, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GlobalSettings {
@@ -6557,6 +6747,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GroupHistory & proto.GroupHistory.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GroupHistory
 		static toObject(m: proto.GroupHistory, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GroupHistory {
@@ -6590,6 +6781,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GroupHistoryBundleInfo & proto.GroupHistoryBundleInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GroupHistoryBundleInfo
 		static toObject(m: proto.GroupHistoryBundleInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GroupHistoryBundleInfo {
@@ -6625,6 +6817,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GroupHistoryIndividualMessageInfo & proto.GroupHistoryIndividualMessageInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GroupHistoryIndividualMessageInfo
 		static toObject(m: proto.GroupHistoryIndividualMessageInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GroupHistoryIndividualMessageInfo {
@@ -6651,6 +6844,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GroupHistoryWithMessageBytes & proto.GroupHistoryWithMessageBytes.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GroupHistoryWithMessageBytes
 		static toObject(m: proto.GroupHistoryWithMessageBytes, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GroupHistoryWithMessageBytes {
@@ -6678,6 +6872,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GroupMembershipForm & proto.GroupMembershipForm.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GroupMembershipForm
 		static toObject(m: proto.GroupMembershipForm, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GroupMembershipForm {
@@ -6702,6 +6897,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GroupMembershipFormMemberTagAnswer & proto.GroupMembershipFormMemberTagAnswer.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GroupMembershipFormMemberTagAnswer
 		static toObject(m: proto.GroupMembershipFormMemberTagAnswer, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GroupMembershipFormMemberTagAnswer {
@@ -6724,6 +6920,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GroupMembershipFormQuestion & proto.GroupMembershipFormQuestion.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GroupMembershipFormQuestion
 		static toObject(m: proto.GroupMembershipFormQuestion, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GroupMembershipFormQuestion {
@@ -6746,6 +6943,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GroupMembershipFormQuestionAnswer & proto.GroupMembershipFormQuestionAnswer.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GroupMembershipFormQuestionAnswer
 		static toObject(m: proto.GroupMembershipFormQuestionAnswer, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GroupMembershipFormQuestionAnswer {
@@ -6770,6 +6968,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GroupMembershipFormSubmission & proto.GroupMembershipFormSubmission.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GroupMembershipFormSubmission
 		static toObject(m: proto.GroupMembershipFormSubmission, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GroupMembershipFormSubmission {
@@ -6794,6 +6993,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GroupMention & proto.GroupMention.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GroupMention
 		static toObject(m: proto.GroupMention, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GroupMention {
@@ -6818,6 +7018,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GroupParticipant & proto.GroupParticipant.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GroupParticipant
 		static toObject(m: proto.GroupParticipant, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GroupParticipant {
@@ -6848,6 +7049,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GroupRootKey & proto.GroupRootKey.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GroupRootKey
 		static toObject(m: proto.GroupRootKey, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GroupRootKey {
@@ -6871,6 +7073,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GroupRootKeyRequest & proto.GroupRootKeyRequest.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GroupRootKeyRequest
 		static toObject(m: proto.GroupRootKeyRequest, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GroupRootKeyRequest {
@@ -6892,6 +7095,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GroupRootKeyShare & proto.GroupRootKeyShare.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GroupRootKeyShare
 		static toObject(m: proto.GroupRootKeyShare, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GroupRootKeyShare {
@@ -6916,6 +7120,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.GroupRootKeyShareEntry & proto.GroupRootKeyShareEntry.$Shape
 		static fromObject(d: { [k: string]: any }): proto.GroupRootKeyShareEntry
 		static toObject(m: proto.GroupRootKeyShareEntry, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace GroupRootKeyShareEntry {
@@ -6942,6 +7147,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.HandshakeMessage & proto.HandshakeMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.HandshakeMessage
 		static toObject(m: proto.HandshakeMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace HandshakeMessage {
@@ -6968,6 +7174,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.HandshakeMessage.ClientFinish & proto.HandshakeMessage.ClientFinish.$Shape
 			static fromObject(d: { [k: string]: any }): proto.HandshakeMessage.ClientFinish
 			static toObject(m: proto.HandshakeMessage.ClientFinish, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ClientFinish {
@@ -7002,6 +7209,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.HandshakeMessage.ClientHello & proto.HandshakeMessage.ClientHello.$Shape
 			static fromObject(d: { [k: string]: any }): proto.HandshakeMessage.ClientHello
 			static toObject(m: proto.HandshakeMessage.ClientHello, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ClientHello {
@@ -7049,6 +7257,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.HandshakeMessage.ServerHello & proto.HandshakeMessage.ServerHello.$Shape
 			static fromObject(d: { [k: string]: any }): proto.HandshakeMessage.ServerHello
 			static toObject(m: proto.HandshakeMessage.ServerHello, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ServerHello {
@@ -7078,6 +7287,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.HatchMetadataSync & proto.HatchMetadataSync.$Shape
 		static fromObject(d: { [k: string]: any }): proto.HatchMetadataSync
 		static toObject(m: proto.HatchMetadataSync, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace HatchMetadataSync {
@@ -7123,6 +7333,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.HistorySync & proto.HistorySync.$Shape
 		static fromObject(d: { [k: string]: any }): proto.HistorySync
 		static toObject(m: proto.HistorySync, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace HistorySync {
@@ -7206,6 +7417,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.HistorySyncMsg & proto.HistorySyncMsg.$Shape
 		static fromObject(d: { [k: string]: any }): proto.HistorySyncMsg
 		static toObject(m: proto.HistorySyncMsg, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace HistorySyncMsg {
@@ -7240,6 +7452,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.HydratedTemplateButton & proto.HydratedTemplateButton.$Shape
 		static fromObject(d: { [k: string]: any }): proto.HydratedTemplateButton
 		static toObject(m: proto.HydratedTemplateButton, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace HydratedTemplateButton {
@@ -7273,6 +7486,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.HydratedTemplateButton.HydratedCallButton & proto.HydratedTemplateButton.HydratedCallButton.$Shape
 			static fromObject(d: { [k: string]: any }): proto.HydratedTemplateButton.HydratedCallButton
 			static toObject(m: proto.HydratedTemplateButton.HydratedCallButton, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace HydratedCallButton {
@@ -7296,6 +7510,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.HydratedTemplateButton.HydratedQuickReplyButton & proto.HydratedTemplateButton.HydratedQuickReplyButton.$Shape
 			static fromObject(d: { [k: string]: any }): proto.HydratedTemplateButton.HydratedQuickReplyButton
 			static toObject(m: proto.HydratedTemplateButton.HydratedQuickReplyButton, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace HydratedQuickReplyButton {
@@ -7321,6 +7536,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.HydratedTemplateButton.HydratedURLButton & proto.HydratedTemplateButton.HydratedURLButton.$Shape
 			static fromObject(d: { [k: string]: any }): proto.HydratedTemplateButton.HydratedURLButton
 			static toObject(m: proto.HydratedTemplateButton.HydratedURLButton, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace HydratedURLButton {
@@ -7352,6 +7568,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.IdentityKeyPairStructure & proto.IdentityKeyPairStructure.$Shape
 		static fromObject(d: { [k: string]: any }): proto.IdentityKeyPairStructure
 		static toObject(m: proto.IdentityKeyPairStructure, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace IdentityKeyPairStructure {
@@ -7375,6 +7592,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.IdentityVerificationState & proto.IdentityVerificationState.$Shape
 		static fromObject(d: { [k: string]: any }): proto.IdentityVerificationState
 		static toObject(m: proto.IdentityVerificationState, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace IdentityVerificationState {
@@ -7414,6 +7632,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.InThreadSurveyMetadata & proto.InThreadSurveyMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.InThreadSurveyMetadata
 		static toObject(m: proto.InThreadSurveyMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace InThreadSurveyMetadata {
@@ -7453,6 +7672,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.InThreadSurveyMetadata.InThreadSurveyOption & proto.InThreadSurveyMetadata.InThreadSurveyOption.$Shape
 			static fromObject(d: { [k: string]: any }): proto.InThreadSurveyMetadata.InThreadSurveyOption
 			static toObject(m: proto.InThreadSurveyMetadata.InThreadSurveyOption, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace InThreadSurveyOption {
@@ -7477,6 +7697,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.InThreadSurveyMetadata.InThreadSurveyPrivacyStatementPart & proto.InThreadSurveyMetadata.InThreadSurveyPrivacyStatementPart.$Shape
 			static fromObject(d: { [k: string]: any }): proto.InThreadSurveyMetadata.InThreadSurveyPrivacyStatementPart
 			static toObject(m: proto.InThreadSurveyMetadata.InThreadSurveyPrivacyStatementPart, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace InThreadSurveyPrivacyStatementPart {
@@ -7501,6 +7722,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.InThreadSurveyMetadata.InThreadSurveyQuestion & proto.InThreadSurveyMetadata.InThreadSurveyQuestion.$Shape
 			static fromObject(d: { [k: string]: any }): proto.InThreadSurveyMetadata.InThreadSurveyQuestion
 			static toObject(m: proto.InThreadSurveyMetadata.InThreadSurveyQuestion, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace InThreadSurveyQuestion {
@@ -7529,6 +7751,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.InlineContact & proto.InlineContact.$Shape
 		static fromObject(d: { [k: string]: any }): proto.InlineContact
 		static toObject(m: proto.InlineContact, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace InlineContact {
@@ -7562,6 +7785,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.InteractiveAnnotation & proto.InteractiveAnnotation.$Shape
 		static fromObject(d: { [k: string]: any }): proto.InteractiveAnnotation
 		static toObject(m: proto.InteractiveAnnotation, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace InteractiveAnnotation {
@@ -7608,6 +7832,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.InteractiveMessageAdditionalMetadata & proto.InteractiveMessageAdditionalMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.InteractiveMessageAdditionalMetadata
 		static toObject(m: proto.InteractiveMessageAdditionalMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace InteractiveMessageAdditionalMetadata {
@@ -7634,6 +7859,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.KeepInChat & proto.KeepInChat.$Shape
 		static fromObject(d: { [k: string]: any }): proto.KeepInChat
 		static toObject(m: proto.KeepInChat, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace KeepInChat {
@@ -7669,6 +7895,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.KeyExchangeMessage & proto.KeyExchangeMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.KeyExchangeMessage
 		static toObject(m: proto.KeyExchangeMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace KeyExchangeMessage {
@@ -7694,6 +7921,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.KeyId & proto.KeyId.$Shape
 		static fromObject(d: { [k: string]: any }): proto.KeyId
 		static toObject(m: proto.KeyId, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace KeyId {
@@ -7715,6 +7943,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.LIDMigrationMappingSyncMessage & proto.LIDMigrationMappingSyncMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.LIDMigrationMappingSyncMessage
 		static toObject(m: proto.LIDMigrationMappingSyncMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace LIDMigrationMappingSyncMessage {
@@ -7737,6 +7966,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.LegacyMessage & proto.LegacyMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.LegacyMessage
 		static toObject(m: proto.LegacyMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace LegacyMessage {
@@ -7762,6 +7992,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.LimitSharing & proto.LimitSharing.$Shape
 		static fromObject(d: { [k: string]: any }): proto.LimitSharing
 		static toObject(m: proto.LimitSharing, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace LimitSharing {
@@ -7794,6 +8025,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.LocalizedName & proto.LocalizedName.$Shape
 		static fromObject(d: { [k: string]: any }): proto.LocalizedName
 		static toObject(m: proto.LocalizedName, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace LocalizedName {
@@ -7819,6 +8051,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.Location & proto.Location.$Shape
 		static fromObject(d: { [k: string]: any }): proto.Location
 		static toObject(m: proto.Location, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace Location {
@@ -7842,6 +8075,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.MediaData & proto.MediaData.$Shape
 		static fromObject(d: { [k: string]: any }): proto.MediaData
 		static toObject(m: proto.MediaData, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace MediaData {
@@ -7864,6 +8098,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.MediaDomainInfo & proto.MediaDomainInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.MediaDomainInfo
 		static toObject(m: proto.MediaDomainInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace MediaDomainInfo {
@@ -7902,6 +8137,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.MediaEntry & proto.MediaEntry.$Shape
 		static fromObject(d: { [k: string]: any }): proto.MediaEntry
 		static toObject(m: proto.MediaEntry, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace MediaEntry {
@@ -7943,6 +8179,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.MediaEntry.DownloadableThumbnail & proto.MediaEntry.DownloadableThumbnail.$Shape
 			static fromObject(d: { [k: string]: any }): proto.MediaEntry.DownloadableThumbnail
 			static toObject(m: proto.MediaEntry.DownloadableThumbnail, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace DownloadableThumbnail {
@@ -7970,6 +8207,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.MediaEntry.ProgressiveJpegDetails & proto.MediaEntry.ProgressiveJpegDetails.$Shape
 			static fromObject(d: { [k: string]: any }): proto.MediaEntry.ProgressiveJpegDetails
 			static toObject(m: proto.MediaEntry.ProgressiveJpegDetails, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ProgressiveJpegDetails {
@@ -8000,6 +8238,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.MediaNotifyMessage & proto.MediaNotifyMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.MediaNotifyMessage
 		static toObject(m: proto.MediaNotifyMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace MediaNotifyMessage {
@@ -8026,6 +8265,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.MediaRetryNotification & proto.MediaRetryNotification.$Shape
 		static fromObject(d: { [k: string]: any }): proto.MediaRetryNotification
 		static toObject(m: proto.MediaRetryNotification, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace MediaRetryNotification {
@@ -8063,6 +8303,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.MemberLabel & proto.MemberLabel.$Shape
 		static fromObject(d: { [k: string]: any }): proto.MemberLabel
 		static toObject(m: proto.MemberLabel, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace MemberLabel {
@@ -8088,6 +8329,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.MembershipFormKeyFingerprintVerification & proto.MembershipFormKeyFingerprintVerification.$Shape
 		static fromObject(d: { [k: string]: any }): proto.MembershipFormKeyFingerprintVerification
 		static toObject(m: proto.MembershipFormKeyFingerprintVerification, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace MembershipFormKeyFingerprintVerification {
@@ -8230,6 +8472,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.Message & proto.Message.$Shape
 		static fromObject(d: { [k: string]: any }): proto.Message
 		static toObject(m: proto.Message, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace Message {
@@ -8493,6 +8736,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.AlbumMessage & proto.Message.AlbumMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.AlbumMessage
 			static toObject(m: proto.Message.AlbumMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AlbumMessage {
@@ -8522,6 +8766,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.AppStateFatalExceptionNotification & proto.Message.AppStateFatalExceptionNotification.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.AppStateFatalExceptionNotification
 			static toObject(m: proto.Message.AppStateFatalExceptionNotification, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AppStateFatalExceptionNotification {
@@ -8545,6 +8790,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.AppStateSyncKey & proto.Message.AppStateSyncKey.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.AppStateSyncKey
 			static toObject(m: proto.Message.AppStateSyncKey, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AppStateSyncKey {
@@ -8569,6 +8815,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.AppStateSyncKeyData & proto.Message.AppStateSyncKeyData.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.AppStateSyncKeyData
 			static toObject(m: proto.Message.AppStateSyncKeyData, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AppStateSyncKeyData {
@@ -8594,6 +8841,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.AppStateSyncKeyFingerprint & proto.Message.AppStateSyncKeyFingerprint.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.AppStateSyncKeyFingerprint
 			static toObject(m: proto.Message.AppStateSyncKeyFingerprint, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AppStateSyncKeyFingerprint {
@@ -8617,6 +8865,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.AppStateSyncKeyId & proto.Message.AppStateSyncKeyId.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.AppStateSyncKeyId
 			static toObject(m: proto.Message.AppStateSyncKeyId, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AppStateSyncKeyId {
@@ -8638,6 +8887,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.AppStateSyncKeyRequest & proto.Message.AppStateSyncKeyRequest.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.AppStateSyncKeyRequest
 			static toObject(m: proto.Message.AppStateSyncKeyRequest, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AppStateSyncKeyRequest {
@@ -8659,6 +8909,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.AppStateSyncKeyShare & proto.Message.AppStateSyncKeyShare.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.AppStateSyncKeyShare
 			static toObject(m: proto.Message.AppStateSyncKeyShare, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AppStateSyncKeyShare {
@@ -8695,6 +8946,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.AudioMessage & proto.Message.AudioMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.AudioMessage
 			static toObject(m: proto.Message.AudioMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AudioMessage {
@@ -8752,6 +9004,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.BCallMessage & proto.Message.BCallMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.BCallMessage
 			static toObject(m: proto.Message.BCallMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BCallMessage {
@@ -8783,6 +9036,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.BotHistoryShareSyncMetadata & proto.Message.BotHistoryShareSyncMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.BotHistoryShareSyncMetadata
 			static toObject(m: proto.Message.BotHistoryShareSyncMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BotHistoryShareSyncMetadata {
@@ -8816,6 +9070,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ButtonsMessage & proto.Message.ButtonsMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ButtonsMessage
 			static toObject(m: proto.Message.ButtonsMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ButtonsMessage {
@@ -8863,6 +9118,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ButtonsMessage.Button & proto.Message.ButtonsMessage.Button.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.ButtonsMessage.Button
 				static toObject(m: proto.Message.ButtonsMessage.Button, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Button {
@@ -8886,6 +9142,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ButtonsMessage.Button.ButtonText & proto.Message.ButtonsMessage.Button.ButtonText.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.ButtonsMessage.Button.ButtonText
 					static toObject(m: proto.Message.ButtonsMessage.Button.ButtonText, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace ButtonText {
@@ -8908,6 +9165,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ButtonsMessage.Button.NativeFlowInfo & proto.Message.ButtonsMessage.Button.NativeFlowInfo.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.ButtonsMessage.Button.NativeFlowInfo
 					static toObject(m: proto.Message.ButtonsMessage.Button.NativeFlowInfo, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace NativeFlowInfo {
@@ -8950,6 +9208,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ButtonsResponseMessage & proto.Message.ButtonsResponseMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ButtonsResponseMessage
 			static toObject(m: proto.Message.ButtonsResponseMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ButtonsResponseMessage {
@@ -8998,6 +9257,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.Call & proto.Message.Call.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.Call
 			static toObject(m: proto.Message.Call, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace Call {
@@ -9048,6 +9308,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.CallLogMessage & proto.Message.CallLogMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.CallLogMessage
 			static toObject(m: proto.Message.CallLogMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CallLogMessage {
@@ -9083,6 +9344,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.CallLogMessage.CallParticipant & proto.Message.CallLogMessage.CallParticipant.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.CallLogMessage.CallParticipant
 				static toObject(m: proto.Message.CallLogMessage.CallParticipant, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace CallParticipant {
@@ -9111,6 +9373,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.CancelPaymentRequestMessage & proto.Message.CancelPaymentRequestMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.CancelPaymentRequestMessage
 			static toObject(m: proto.Message.CancelPaymentRequestMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CancelPaymentRequestMessage {
@@ -9133,6 +9396,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.Chat & proto.Message.Chat.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.Chat
 			static toObject(m: proto.Message.Chat, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace Chat {
@@ -9156,6 +9420,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ChatAnimatedWallpaper & proto.Message.ChatAnimatedWallpaper.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ChatAnimatedWallpaper
 			static toObject(m: proto.Message.ChatAnimatedWallpaper, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ChatAnimatedWallpaper {
@@ -9182,6 +9447,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ChatCustomImageWallpaper & proto.Message.ChatCustomImageWallpaper.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ChatCustomImageWallpaper
 			static toObject(m: proto.Message.ChatCustomImageWallpaper, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ChatCustomImageWallpaper {
@@ -9207,6 +9473,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ChatDefaultWallpaper & proto.Message.ChatDefaultWallpaper.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ChatDefaultWallpaper
 			static toObject(m: proto.Message.ChatDefaultWallpaper, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ChatDefaultWallpaper {
@@ -9232,6 +9499,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ChatSolidColorWallpaper & proto.Message.ChatSolidColorWallpaper.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ChatSolidColorWallpaper
 			static toObject(m: proto.Message.ChatSolidColorWallpaper, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ChatSolidColorWallpaper {
@@ -9258,6 +9526,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ChatStockImageWallpaper & proto.Message.ChatStockImageWallpaper.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ChatStockImageWallpaper
 			static toObject(m: proto.Message.ChatStockImageWallpaper, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ChatStockImageWallpaper {
@@ -9288,6 +9557,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ChatThemeSetting & proto.Message.ChatThemeSetting.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ChatThemeSetting
 			static toObject(m: proto.Message.ChatThemeSetting, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ChatThemeSetting {
@@ -9334,6 +9604,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.CloudAPIThreadControlNotification & proto.Message.CloudAPIThreadControlNotification.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.CloudAPIThreadControlNotification
 			static toObject(m: proto.Message.CloudAPIThreadControlNotification, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CloudAPIThreadControlNotification {
@@ -9366,6 +9637,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.CloudAPIThreadControlNotification.CloudAPIThreadControlNotificationContent & proto.Message.CloudAPIThreadControlNotification.CloudAPIThreadControlNotificationContent.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.CloudAPIThreadControlNotification.CloudAPIThreadControlNotificationContent
 				static toObject(m: proto.Message.CloudAPIThreadControlNotification.CloudAPIThreadControlNotificationContent, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace CloudAPIThreadControlNotificationContent {
@@ -9390,6 +9662,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.CoexConnectionDescriptor & proto.Message.CoexConnectionDescriptor.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.CoexConnectionDescriptor
 			static toObject(m: proto.Message.CoexConnectionDescriptor, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CoexConnectionDescriptor {
@@ -9413,6 +9686,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.CommentMessage & proto.Message.CommentMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.CommentMessage
 			static toObject(m: proto.Message.CommentMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CommentMessage {
@@ -9442,6 +9716,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ConditionalRevealMessage & proto.Message.ConditionalRevealMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ConditionalRevealMessage
 			static toObject(m: proto.Message.ConditionalRevealMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ConditionalRevealMessage {
@@ -9473,6 +9748,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ContactMessage & proto.Message.ContactMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ContactMessage
 			static toObject(m: proto.Message.ContactMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ContactMessage {
@@ -9505,6 +9781,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ContactsArrayMessage & proto.Message.ContactsArrayMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ContactsArrayMessage
 			static toObject(m: proto.Message.ContactsArrayMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ContactsArrayMessage {
@@ -9533,6 +9810,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.DeclinePaymentRequestMessage & proto.Message.DeclinePaymentRequestMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.DeclinePaymentRequestMessage
 			static toObject(m: proto.Message.DeclinePaymentRequestMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace DeclinePaymentRequestMessage {
@@ -9556,6 +9834,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.DeviceSentMessage & proto.Message.DeviceSentMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.DeviceSentMessage
 			static toObject(m: proto.Message.DeviceSentMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace DeviceSentMessage {
@@ -9605,6 +9884,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.DocumentMessage & proto.Message.DocumentMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.DocumentMessage
 			static toObject(m: proto.Message.DocumentMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace DocumentMessage {
@@ -9673,6 +9953,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.EncCommentMessage & proto.Message.EncCommentMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.EncCommentMessage
 			static toObject(m: proto.Message.EncCommentMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace EncCommentMessage {
@@ -9698,6 +9979,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.EncEventResponseMessage & proto.Message.EncEventResponseMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.EncEventResponseMessage
 			static toObject(m: proto.Message.EncEventResponseMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace EncEventResponseMessage {
@@ -9723,6 +10005,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.EncReactionMessage & proto.Message.EncReactionMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.EncReactionMessage
 			static toObject(m: proto.Message.EncReactionMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace EncReactionMessage {
@@ -9758,6 +10041,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.EventInviteMessage & proto.Message.EventInviteMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.EventInviteMessage
 			static toObject(m: proto.Message.EventInviteMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace EventInviteMessage {
@@ -9826,6 +10110,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.EventMessage & proto.Message.EventMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.EventMessage
 			static toObject(m: proto.Message.EventMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace EventMessage {
@@ -9874,6 +10159,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.EventResponseMessage & proto.Message.EventResponseMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.EventResponseMessage
 			static toObject(m: proto.Message.EventResponseMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace EventResponseMessage {
@@ -9934,6 +10220,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ExtendedTextMessage & proto.Message.ExtendedTextMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ExtendedTextMessage
 			static toObject(m: proto.Message.ExtendedTextMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ExtendedTextMessage {
@@ -10045,6 +10332,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.FullHistorySyncOnDemandConfig & proto.Message.FullHistorySyncOnDemandConfig.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.FullHistorySyncOnDemandConfig
 			static toObject(m: proto.Message.FullHistorySyncOnDemandConfig, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace FullHistorySyncOnDemandConfig {
@@ -10070,6 +10358,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.FullHistorySyncOnDemandRequestMetadata & proto.Message.FullHistorySyncOnDemandRequestMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.FullHistorySyncOnDemandRequestMetadata
 			static toObject(m: proto.Message.FullHistorySyncOnDemandRequestMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace FullHistorySyncOnDemandRequestMetadata {
@@ -10094,6 +10383,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.FutureProofMessage & proto.Message.FutureProofMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.FutureProofMessage
 			static toObject(m: proto.Message.FutureProofMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace FutureProofMessage {
@@ -10125,6 +10415,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.GroupInviteMessage & proto.Message.GroupInviteMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.GroupInviteMessage
 			static toObject(m: proto.Message.GroupInviteMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace GroupInviteMessage {
@@ -10175,6 +10466,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.HighlyStructuredMessage & proto.Message.HighlyStructuredMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.HighlyStructuredMessage
 			static toObject(m: proto.Message.HighlyStructuredMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace HighlyStructuredMessage {
@@ -10217,6 +10509,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.HighlyStructuredMessage.HSMLocalizableParameter & proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.HighlyStructuredMessage.HSMLocalizableParameter
 				static toObject(m: proto.Message.HighlyStructuredMessage.HSMLocalizableParameter, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace HSMLocalizableParameter {
@@ -10248,6 +10541,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMCurrency & proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMCurrency.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMCurrency
 					static toObject(m: proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMCurrency, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace HSMCurrency {
@@ -10272,6 +10566,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMDateTime & proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMDateTime.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMDateTime
 					static toObject(m: proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMDateTime, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace HSMDateTime {
@@ -10306,6 +10601,7 @@ export namespace proto {
 						static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMDateTime.HSMDateTimeComponent & proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMDateTime.HSMDateTimeComponent.$Shape
 						static fromObject(d: { [k: string]: any }): proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMDateTime.HSMDateTimeComponent
 						static toObject(m: proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMDateTime.HSMDateTimeComponent, o?: PBConversionOptions): { [k: string]: any }
+						static verify(m: { [k: string]: any }): string|null
 						toJSON(): { [k: string]: any }
 					}
 					namespace HSMDateTimeComponent {
@@ -10346,6 +10642,7 @@ export namespace proto {
 						static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMDateTime.HSMDateTimeUnixEpoch & proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMDateTime.HSMDateTimeUnixEpoch.$Shape
 						static fromObject(d: { [k: string]: any }): proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMDateTime.HSMDateTimeUnixEpoch
 						static toObject(m: proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMDateTime.HSMDateTimeUnixEpoch, o?: PBConversionOptions): { [k: string]: any }
+						static verify(m: { [k: string]: any }): string|null
 						toJSON(): { [k: string]: any }
 					}
 					namespace HSMDateTimeUnixEpoch {
@@ -10371,6 +10668,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.HistoryShareMessageEntry & proto.Message.HistoryShareMessageEntry.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.HistoryShareMessageEntry
 			static toObject(m: proto.Message.HistoryShareMessageEntry, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace HistoryShareMessageEntry {
@@ -10393,6 +10691,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.HistorySyncMessageAccessStatus & proto.Message.HistorySyncMessageAccessStatus.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.HistorySyncMessageAccessStatus
 			static toObject(m: proto.Message.HistorySyncMessageAccessStatus, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace HistorySyncMessageAccessStatus {
@@ -10428,6 +10727,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.HistorySyncNotification & proto.Message.HistorySyncNotification.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.HistorySyncNotification
 			static toObject(m: proto.Message.HistorySyncNotification, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace HistorySyncNotification {
@@ -10504,6 +10804,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ImageMessage & proto.Message.ImageMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ImageMessage
 			static toObject(m: proto.Message.ImageMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ImageMessage {
@@ -10592,6 +10893,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.InitialSecurityNotificationSettingSync & proto.Message.InitialSecurityNotificationSettingSync.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.InitialSecurityNotificationSettingSync
 			static toObject(m: proto.Message.InitialSecurityNotificationSettingSync, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace InitialSecurityNotificationSettingSync {
@@ -10630,6 +10932,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.InteractiveMessage & proto.Message.InteractiveMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.InteractiveMessage
 			static toObject(m: proto.Message.InteractiveMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace InteractiveMessage {
@@ -10677,6 +10980,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.InteractiveMessage.BloksWidget & proto.Message.InteractiveMessage.BloksWidget.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.InteractiveMessage.BloksWidget
 				static toObject(m: proto.Message.InteractiveMessage.BloksWidget, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace BloksWidget {
@@ -10701,6 +11005,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.InteractiveMessage.Body & proto.Message.InteractiveMessage.Body.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.InteractiveMessage.Body
 				static toObject(m: proto.Message.InteractiveMessage.Body, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Body {
@@ -10724,6 +11029,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.InteractiveMessage.CarouselMessage & proto.Message.InteractiveMessage.CarouselMessage.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.InteractiveMessage.CarouselMessage
 				static toObject(m: proto.Message.InteractiveMessage.CarouselMessage, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace CarouselMessage {
@@ -10759,6 +11065,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.InteractiveMessage.CollectionMessage & proto.Message.InteractiveMessage.CollectionMessage.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.InteractiveMessage.CollectionMessage
 				static toObject(m: proto.Message.InteractiveMessage.CollectionMessage, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace CollectionMessage {
@@ -10785,6 +11092,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.InteractiveMessage.Footer & proto.Message.InteractiveMessage.Footer.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.InteractiveMessage.Footer
 				static toObject(m: proto.Message.InteractiveMessage.Footer, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Footer {
@@ -10826,6 +11134,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.InteractiveMessage.Header & proto.Message.InteractiveMessage.Header.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.InteractiveMessage.Header
 				static toObject(m: proto.Message.InteractiveMessage.Header, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Header {
@@ -10873,6 +11182,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.InteractiveMessage.NativeFlowMessage & proto.Message.InteractiveMessage.NativeFlowMessage.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.InteractiveMessage.NativeFlowMessage
 				static toObject(m: proto.Message.InteractiveMessage.NativeFlowMessage, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace NativeFlowMessage {
@@ -10896,6 +11206,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.InteractiveMessage.NativeFlowMessage.NativeFlowButton & proto.Message.InteractiveMessage.NativeFlowMessage.NativeFlowButton.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.InteractiveMessage.NativeFlowMessage.NativeFlowButton
 					static toObject(m: proto.Message.InteractiveMessage.NativeFlowMessage.NativeFlowButton, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace NativeFlowButton {
@@ -10921,6 +11232,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.InteractiveMessage.ShopMessage & proto.Message.InteractiveMessage.ShopMessage.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.InteractiveMessage.ShopMessage
 				static toObject(m: proto.Message.InteractiveMessage.ShopMessage, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace ShopMessage {
@@ -10954,6 +11266,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.InteractiveResponseMessage & proto.Message.InteractiveResponseMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.InteractiveResponseMessage
 			static toObject(m: proto.Message.InteractiveResponseMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace InteractiveResponseMessage {
@@ -10985,6 +11298,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.InteractiveResponseMessage.Body & proto.Message.InteractiveResponseMessage.Body.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.InteractiveResponseMessage.Body
 				static toObject(m: proto.Message.InteractiveResponseMessage.Body, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Body {
@@ -11013,6 +11327,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.InteractiveResponseMessage.NativeFlowResponseMessage & proto.Message.InteractiveResponseMessage.NativeFlowResponseMessage.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.InteractiveResponseMessage.NativeFlowResponseMessage
 				static toObject(m: proto.Message.InteractiveResponseMessage.NativeFlowResponseMessage, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace NativeFlowResponseMessage {
@@ -11046,6 +11361,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.InvoiceMessage & proto.Message.InvoiceMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.InvoiceMessage
 			static toObject(m: proto.Message.InvoiceMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace InvoiceMessage {
@@ -11082,6 +11398,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.KeepInChatMessage & proto.Message.KeepInChatMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.KeepInChatMessage
 			static toObject(m: proto.Message.KeepInChatMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace KeepInChatMessage {
@@ -11114,6 +11431,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.LinkPreviewMetadata & proto.Message.LinkPreviewMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.LinkPreviewMetadata
 			static toObject(m: proto.Message.LinkPreviewMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace LinkPreviewMetadata {
@@ -11159,6 +11477,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ListMessage & proto.Message.ListMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ListMessage
 			static toObject(m: proto.Message.ListMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ListMessage {
@@ -11201,6 +11520,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ListMessage.Product & proto.Message.ListMessage.Product.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.ListMessage.Product
 				static toObject(m: proto.Message.ListMessage.Product, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Product {
@@ -11223,6 +11543,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ListMessage.ProductListHeaderImage & proto.Message.ListMessage.ProductListHeaderImage.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.ListMessage.ProductListHeaderImage
 				static toObject(m: proto.Message.ListMessage.ProductListHeaderImage, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace ProductListHeaderImage {
@@ -11247,6 +11568,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ListMessage.ProductListInfo & proto.Message.ListMessage.ProductListInfo.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.ListMessage.ProductListInfo
 				static toObject(m: proto.Message.ListMessage.ProductListInfo, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace ProductListInfo {
@@ -11271,6 +11593,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ListMessage.ProductSection & proto.Message.ListMessage.ProductSection.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.ListMessage.ProductSection
 				static toObject(m: proto.Message.ListMessage.ProductSection, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace ProductSection {
@@ -11295,6 +11618,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ListMessage.Row & proto.Message.ListMessage.Row.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.ListMessage.Row
 				static toObject(m: proto.Message.ListMessage.Row, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Row {
@@ -11319,6 +11643,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ListMessage.Section & proto.Message.ListMessage.Section.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.ListMessage.Section
 				static toObject(m: proto.Message.ListMessage.Section, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Section {
@@ -11346,6 +11671,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ListResponseMessage & proto.Message.ListResponseMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ListResponseMessage
 			static toObject(m: proto.Message.ListResponseMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ListResponseMessage {
@@ -11381,6 +11707,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ListResponseMessage.SingleSelectReply & proto.Message.ListResponseMessage.SingleSelectReply.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.ListResponseMessage.SingleSelectReply
 				static toObject(m: proto.Message.ListResponseMessage.SingleSelectReply, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace SingleSelectReply {
@@ -11412,6 +11739,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.LiveLocationMessage & proto.Message.LiveLocationMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.LiveLocationMessage
 			static toObject(m: proto.Message.LiveLocationMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace LiveLocationMessage {
@@ -11465,6 +11793,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.LocationMessage & proto.Message.LocationMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.LocationMessage
 			static toObject(m: proto.Message.LocationMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace LocationMessage {
@@ -11517,6 +11846,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.MMSThumbnailMetadata & proto.Message.MMSThumbnailMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.MMSThumbnailMetadata
 			static toObject(m: proto.Message.MMSThumbnailMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MMSThumbnailMetadata {
@@ -11547,6 +11877,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.MarkAsVerifiedAction & proto.Message.MarkAsVerifiedAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.MarkAsVerifiedAction
 			static toObject(m: proto.Message.MarkAsVerifiedAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MarkAsVerifiedAction {
@@ -11578,6 +11909,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.MessageHistoryBundle & proto.Message.MessageHistoryBundle.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.MessageHistoryBundle
 			static toObject(m: proto.Message.MessageHistoryBundle, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MessageHistoryBundle {
@@ -11621,6 +11953,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.MessageHistoryMetadata & proto.Message.MessageHistoryMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.MessageHistoryMetadata
 			static toObject(m: proto.Message.MessageHistoryMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MessageHistoryMetadata {
@@ -11649,6 +11982,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.MessageHistoryNotice & proto.Message.MessageHistoryNotice.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.MessageHistoryNotice
 			static toObject(m: proto.Message.MessageHistoryNotice, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MessageHistoryNotice {
@@ -11682,6 +12016,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.MusicMessage & proto.Message.MusicMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.MusicMessage
 			static toObject(m: proto.Message.MusicMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MusicMessage {
@@ -11715,6 +12050,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.MusicMessage.Lyrics & proto.Message.MusicMessage.Lyrics.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.MusicMessage.Lyrics
 				static toObject(m: proto.Message.MusicMessage.Lyrics, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Lyrics {
@@ -11738,6 +12074,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.MusicMessage.Lyrics.Line & proto.Message.MusicMessage.Lyrics.Line.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.MusicMessage.Lyrics.Line
 					static toObject(m: proto.Message.MusicMessage.Lyrics.Line, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace Line {
@@ -11764,6 +12101,7 @@ export namespace proto {
 						static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.MusicMessage.Lyrics.Line.WordOffset & proto.Message.MusicMessage.Lyrics.Line.WordOffset.$Shape
 						static fromObject(d: { [k: string]: any }): proto.Message.MusicMessage.Lyrics.Line.WordOffset
 						static toObject(m: proto.Message.MusicMessage.Lyrics.Line.WordOffset, o?: PBConversionOptions): { [k: string]: any }
+						static verify(m: { [k: string]: any }): string|null
 						toJSON(): { [k: string]: any }
 					}
 					namespace WordOffset {
@@ -11802,6 +12140,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.NewsletterAdminInviteMessage & proto.Message.NewsletterAdminInviteMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.NewsletterAdminInviteMessage
 			static toObject(m: proto.Message.NewsletterAdminInviteMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace NewsletterAdminInviteMessage {
@@ -11840,6 +12179,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.NewsletterFollowerInviteMessage & proto.Message.NewsletterFollowerInviteMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.NewsletterFollowerInviteMessage
 			static toObject(m: proto.Message.NewsletterFollowerInviteMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace NewsletterFollowerInviteMessage {
@@ -11886,6 +12226,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.OrderMessage & proto.Message.OrderMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.OrderMessage
 			static toObject(m: proto.Message.OrderMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace OrderMessage {
@@ -11953,6 +12294,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PaymentDetailsMessage & proto.Message.PaymentDetailsMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PaymentDetailsMessage
 			static toObject(m: proto.Message.PaymentDetailsMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PaymentDetailsMessage {
@@ -12001,6 +12343,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PaymentExtendedMetadata & proto.Message.PaymentExtendedMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PaymentExtendedMetadata
 			static toObject(m: proto.Message.PaymentExtendedMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PaymentExtendedMetadata {
@@ -12028,6 +12371,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PaymentInviteMessage & proto.Message.PaymentInviteMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PaymentInviteMessage
 			static toObject(m: proto.Message.PaymentInviteMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PaymentInviteMessage {
@@ -12066,6 +12410,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PaymentLinkMetadata & proto.Message.PaymentLinkMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PaymentLinkMetadata
 			static toObject(m: proto.Message.PaymentLinkMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PaymentLinkMetadata {
@@ -12088,6 +12433,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PaymentLinkMetadata.PaymentLinkButton & proto.Message.PaymentLinkMetadata.PaymentLinkButton.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PaymentLinkMetadata.PaymentLinkButton
 				static toObject(m: proto.Message.PaymentLinkMetadata.PaymentLinkButton, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace PaymentLinkButton {
@@ -12109,6 +12455,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PaymentLinkMetadata.PaymentLinkHeader & proto.Message.PaymentLinkMetadata.PaymentLinkHeader.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PaymentLinkMetadata.PaymentLinkHeader
 				static toObject(m: proto.Message.PaymentLinkMetadata.PaymentLinkHeader, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace PaymentLinkHeader {
@@ -12134,6 +12481,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PaymentLinkMetadata.PaymentLinkProvider & proto.Message.PaymentLinkMetadata.PaymentLinkProvider.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PaymentLinkMetadata.PaymentLinkProvider
 				static toObject(m: proto.Message.PaymentLinkMetadata.PaymentLinkProvider, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace PaymentLinkProvider {
@@ -12164,6 +12512,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PaymentReminderMessage & proto.Message.PaymentReminderMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PaymentReminderMessage
 			static toObject(m: proto.Message.PaymentReminderMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PaymentReminderMessage {
@@ -12220,6 +12569,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage & proto.Message.PeerDataOperationRequestMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestMessage
 			static toObject(m: proto.Message.PeerDataOperationRequestMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PeerDataOperationRequestMessage {
@@ -12252,6 +12602,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage.BizBroadcastInsightsContactListRequest & proto.Message.PeerDataOperationRequestMessage.BizBroadcastInsightsContactListRequest.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestMessage.BizBroadcastInsightsContactListRequest
 				static toObject(m: proto.Message.PeerDataOperationRequestMessage.BizBroadcastInsightsContactListRequest, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace BizBroadcastInsightsContactListRequest {
@@ -12273,6 +12624,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage.BizBroadcastInsightsRefreshRequest & proto.Message.PeerDataOperationRequestMessage.BizBroadcastInsightsRefreshRequest.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestMessage.BizBroadcastInsightsRefreshRequest
 				static toObject(m: proto.Message.PeerDataOperationRequestMessage.BizBroadcastInsightsRefreshRequest, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace BizBroadcastInsightsRefreshRequest {
@@ -12294,6 +12646,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage.CompanionCanonicalUserNonceFetchRequest & proto.Message.PeerDataOperationRequestMessage.CompanionCanonicalUserNonceFetchRequest.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestMessage.CompanionCanonicalUserNonceFetchRequest
 				static toObject(m: proto.Message.PeerDataOperationRequestMessage.CompanionCanonicalUserNonceFetchRequest, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace CompanionCanonicalUserNonceFetchRequest {
@@ -12317,6 +12670,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage.FullHistorySyncOnDemandRequest & proto.Message.PeerDataOperationRequestMessage.FullHistorySyncOnDemandRequest.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestMessage.FullHistorySyncOnDemandRequest
 				static toObject(m: proto.Message.PeerDataOperationRequestMessage.FullHistorySyncOnDemandRequest, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace FullHistorySyncOnDemandRequest {
@@ -12344,6 +12698,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage.GalaxyFlowAction & proto.Message.PeerDataOperationRequestMessage.GalaxyFlowAction.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestMessage.GalaxyFlowAction
 				static toObject(m: proto.Message.PeerDataOperationRequestMessage.GalaxyFlowAction, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace GalaxyFlowAction {
@@ -12376,6 +12731,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage.HistorySyncChunkRetryRequest & proto.Message.PeerDataOperationRequestMessage.HistorySyncChunkRetryRequest.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestMessage.HistorySyncChunkRetryRequest
 				static toObject(m: proto.Message.PeerDataOperationRequestMessage.HistorySyncChunkRetryRequest, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace HistorySyncChunkRetryRequest {
@@ -12407,6 +12763,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage.HistorySyncOnDemandRequest & proto.Message.PeerDataOperationRequestMessage.HistorySyncOnDemandRequest.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestMessage.HistorySyncOnDemandRequest
 				static toObject(m: proto.Message.PeerDataOperationRequestMessage.HistorySyncOnDemandRequest, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace HistorySyncOnDemandRequest {
@@ -12439,6 +12796,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage.PlaceholderMessageResendRequest & proto.Message.PeerDataOperationRequestMessage.PlaceholderMessageResendRequest.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestMessage.PlaceholderMessageResendRequest
 				static toObject(m: proto.Message.PeerDataOperationRequestMessage.PlaceholderMessageResendRequest, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace PlaceholderMessageResendRequest {
@@ -12461,6 +12819,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage.RecentConversationsOnDemandRequest & proto.Message.PeerDataOperationRequestMessage.RecentConversationsOnDemandRequest.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestMessage.RecentConversationsOnDemandRequest
 				static toObject(m: proto.Message.PeerDataOperationRequestMessage.RecentConversationsOnDemandRequest, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace RecentConversationsOnDemandRequest {
@@ -12483,6 +12842,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage.RequestStickerReupload & proto.Message.PeerDataOperationRequestMessage.RequestStickerReupload.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestMessage.RequestStickerReupload
 				static toObject(m: proto.Message.PeerDataOperationRequestMessage.RequestStickerReupload, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace RequestStickerReupload {
@@ -12505,6 +12865,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage.RequestUrlPreview & proto.Message.PeerDataOperationRequestMessage.RequestUrlPreview.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestMessage.RequestUrlPreview
 				static toObject(m: proto.Message.PeerDataOperationRequestMessage.RequestUrlPreview, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace RequestUrlPreview {
@@ -12528,6 +12889,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestMessage.SyncDCollectionFatalRecoveryRequest & proto.Message.PeerDataOperationRequestMessage.SyncDCollectionFatalRecoveryRequest.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestMessage.SyncDCollectionFatalRecoveryRequest
 				static toObject(m: proto.Message.PeerDataOperationRequestMessage.SyncDCollectionFatalRecoveryRequest, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace SyncDCollectionFatalRecoveryRequest {
@@ -12553,6 +12915,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage & proto.Message.PeerDataOperationRequestResponseMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage
 			static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PeerDataOperationRequestResponseMessage {
@@ -12592,6 +12955,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult & proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult
 				static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace PeerDataOperationResult {
@@ -12641,6 +13005,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.BizBroadcastInsightsContactListResponse & proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.BizBroadcastInsightsContactListResponse.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.BizBroadcastInsightsContactListResponse
 					static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.BizBroadcastInsightsContactListResponse, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace BizBroadcastInsightsContactListResponse {
@@ -12665,6 +13030,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.BizBroadcastInsightsContactState & proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.BizBroadcastInsightsContactState.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.BizBroadcastInsightsContactState
 					static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.BizBroadcastInsightsContactState, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace BizBroadcastInsightsContactState {
@@ -12689,6 +13055,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.CompanionCanonicalUserNonceFetchResponse & proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.CompanionCanonicalUserNonceFetchResponse.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.CompanionCanonicalUserNonceFetchResponse
 					static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.CompanionCanonicalUserNonceFetchResponse, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace CompanionCanonicalUserNonceFetchResponse {
@@ -12712,6 +13079,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.CompanionMetaNonceFetchResponse & proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.CompanionMetaNonceFetchResponse.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.CompanionMetaNonceFetchResponse
 					static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.CompanionMetaNonceFetchResponse, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace CompanionMetaNonceFetchResponse {
@@ -12736,6 +13104,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.ContactRefreshResponse & proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.ContactRefreshResponse.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.ContactRefreshResponse
 					static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.ContactRefreshResponse, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace ContactRefreshResponse {
@@ -12769,6 +13138,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.FlowResponsesCsvBundle & proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.FlowResponsesCsvBundle.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.FlowResponsesCsvBundle
 					static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.FlowResponsesCsvBundle, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace FlowResponsesCsvBundle {
@@ -12800,6 +13170,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.FullHistorySyncOnDemandRequestResponse & proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.FullHistorySyncOnDemandRequestResponse.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.FullHistorySyncOnDemandRequestResponse
 					static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.FullHistorySyncOnDemandRequestResponse, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace FullHistorySyncOnDemandRequestResponse {
@@ -12836,6 +13207,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.HistorySyncChunkRetryResponse & proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.HistorySyncChunkRetryResponse.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.HistorySyncChunkRetryResponse
 					static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.HistorySyncChunkRetryResponse, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace HistorySyncChunkRetryResponse {
@@ -12876,6 +13248,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse & proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse
 					static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace LinkPreviewResponse {
@@ -12909,6 +13282,7 @@ export namespace proto {
 						static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.LinkPreviewHighQualityThumbnail & proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.LinkPreviewHighQualityThumbnail.$Shape
 						static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.LinkPreviewHighQualityThumbnail
 						static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.LinkPreviewHighQualityThumbnail, o?: PBConversionOptions): { [k: string]: any }
+						static verify(m: { [k: string]: any }): string|null
 						toJSON(): { [k: string]: any }
 					}
 					namespace LinkPreviewHighQualityThumbnail {
@@ -12940,6 +13314,7 @@ export namespace proto {
 						static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.PaymentLinkPreviewMetadata & proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.PaymentLinkPreviewMetadata.$Shape
 						static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.PaymentLinkPreviewMetadata
 						static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.PaymentLinkPreviewMetadata, o?: PBConversionOptions): { [k: string]: any }
+						static verify(m: { [k: string]: any }): string|null
 						toJSON(): { [k: string]: any }
 					}
 					namespace PaymentLinkPreviewMetadata {
@@ -12966,6 +13341,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.PlaceholderMessageResendResponse & proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.PlaceholderMessageResendResponse.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.PlaceholderMessageResendResponse
 					static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.PlaceholderMessageResendResponse, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace PlaceholderMessageResendResponse {
@@ -12988,6 +13364,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.SyncDSnapshotFatalRecoveryResponse & proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.SyncDSnapshotFatalRecoveryResponse.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.SyncDSnapshotFatalRecoveryResponse
 					static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.SyncDSnapshotFatalRecoveryResponse, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace SyncDSnapshotFatalRecoveryResponse {
@@ -13011,6 +13388,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.WaffleNonceFetchResponse & proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.WaffleNonceFetchResponse.$Shape
 					static fromObject(d: { [k: string]: any }): proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.WaffleNonceFetchResponse
 					static toObject(m: proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.WaffleNonceFetchResponse, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace WaffleNonceFetchResponse {
@@ -13055,6 +13433,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PinInChatMessage & proto.Message.PinInChatMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PinInChatMessage
 			static toObject(m: proto.Message.PinInChatMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PinInChatMessage {
@@ -13083,6 +13462,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PlaceholderMessage & proto.Message.PlaceholderMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PlaceholderMessage
 			static toObject(m: proto.Message.PlaceholderMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PlaceholderMessage {
@@ -13109,6 +13489,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PollAddOptionMessage & proto.Message.PollAddOptionMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PollAddOptionMessage
 			static toObject(m: proto.Message.PollAddOptionMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PollAddOptionMessage {
@@ -13147,6 +13528,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PollCreationMessage & proto.Message.PollCreationMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PollCreationMessage
 			static toObject(m: proto.Message.PollCreationMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PollCreationMessage {
@@ -13191,6 +13573,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PollCreationMessage.Option & proto.Message.PollCreationMessage.Option.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PollCreationMessage.Option
 				static toObject(m: proto.Message.PollCreationMessage.Option, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Option {
@@ -13215,6 +13598,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PollEncValue & proto.Message.PollEncValue.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PollEncValue
 			static toObject(m: proto.Message.PollEncValue, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PollEncValue {
@@ -13240,6 +13624,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PollResultSnapshotMessage & proto.Message.PollResultSnapshotMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PollResultSnapshotMessage
 			static toObject(m: proto.Message.PollResultSnapshotMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PollResultSnapshotMessage {
@@ -13270,6 +13655,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PollResultSnapshotMessage.PollVote & proto.Message.PollResultSnapshotMessage.PollVote.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.PollResultSnapshotMessage.PollVote
 				static toObject(m: proto.Message.PollResultSnapshotMessage.PollVote, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace PollVote {
@@ -13300,6 +13686,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PollUpdateMessage & proto.Message.PollUpdateMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PollUpdateMessage
 			static toObject(m: proto.Message.PollUpdateMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PollUpdateMessage {
@@ -13325,6 +13712,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PollUpdateMessageMetadata & proto.Message.PollUpdateMessageMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PollUpdateMessageMetadata
 			static toObject(m: proto.Message.PollUpdateMessageMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PollUpdateMessageMetadata {
@@ -13347,6 +13735,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.PollVoteMessage & proto.Message.PollVoteMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.PollVoteMessage
 			static toObject(m: proto.Message.PollVoteMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PollVoteMessage {
@@ -13373,6 +13762,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ProductMessage & proto.Message.ProductMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ProductMessage
 			static toObject(m: proto.Message.ProductMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ProductMessage {
@@ -13408,6 +13798,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ProductMessage.CatalogSnapshot & proto.Message.ProductMessage.CatalogSnapshot.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.ProductMessage.CatalogSnapshot
 				static toObject(m: proto.Message.ProductMessage.CatalogSnapshot, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace CatalogSnapshot {
@@ -13447,6 +13838,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ProductMessage.ProductSnapshot & proto.Message.ProductMessage.ProductSnapshot.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.ProductMessage.ProductSnapshot
 				static toObject(m: proto.Message.ProductMessage.ProductSnapshot, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace ProductSnapshot {
@@ -13530,6 +13922,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ProtocolMessage & proto.Message.ProtocolMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ProtocolMessage
 			static toObject(m: proto.Message.ProtocolMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ProtocolMessage {
@@ -13667,6 +14060,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.QuestionResponseMessage & proto.Message.QuestionResponseMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.QuestionResponseMessage
 			static toObject(m: proto.Message.QuestionResponseMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace QuestionResponseMessage {
@@ -13692,6 +14086,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ReactionMessage & proto.Message.ReactionMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ReactionMessage
 			static toObject(m: proto.Message.ReactionMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ReactionMessage {
@@ -13716,6 +14111,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.RequestLocationMessage & proto.Message.RequestLocationMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.RequestLocationMessage
 			static toObject(m: proto.Message.RequestLocationMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace RequestLocationMessage {
@@ -13742,6 +14138,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.RequestLocationUpdateMessage & proto.Message.RequestLocationUpdateMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.RequestLocationUpdateMessage
 			static toObject(m: proto.Message.RequestLocationUpdateMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace RequestLocationUpdateMessage {
@@ -13775,6 +14172,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.RequestPaymentMessage & proto.Message.RequestPaymentMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.RequestPaymentMessage
 			static toObject(m: proto.Message.RequestPaymentMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace RequestPaymentMessage {
@@ -13811,6 +14209,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.RequestPhoneNumberMessage & proto.Message.RequestPhoneNumberMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.RequestPhoneNumberMessage
 			static toObject(m: proto.Message.RequestPhoneNumberMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace RequestPhoneNumberMessage {
@@ -13837,6 +14236,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.RequestWelcomeMessageMetadata & proto.Message.RequestWelcomeMessageMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.RequestWelcomeMessageMetadata
 			static toObject(m: proto.Message.RequestWelcomeMessageMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace RequestWelcomeMessageMetadata {
@@ -13868,6 +14268,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.RootSecretDistributeMessage & proto.Message.RootSecretDistributeMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.RootSecretDistributeMessage
 			static toObject(m: proto.Message.RootSecretDistributeMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace RootSecretDistributeMessage {
@@ -13891,6 +14292,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ScheduledCallCreationMessage & proto.Message.ScheduledCallCreationMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ScheduledCallCreationMessage
 			static toObject(m: proto.Message.ScheduledCallCreationMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ScheduledCallCreationMessage {
@@ -13920,6 +14322,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.ScheduledCallEditMessage & proto.Message.ScheduledCallEditMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.ScheduledCallEditMessage
 			static toObject(m: proto.Message.ScheduledCallEditMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ScheduledCallEditMessage {
@@ -13950,6 +14353,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.SecretEncryptedMessage & proto.Message.SecretEncryptedMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.SecretEncryptedMessage
 			static toObject(m: proto.Message.SecretEncryptedMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SecretEncryptedMessage {
@@ -13986,6 +14390,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.SendPaymentMessage & proto.Message.SendPaymentMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.SendPaymentMessage
 			static toObject(m: proto.Message.SendPaymentMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SendPaymentMessage {
@@ -14017,6 +14422,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.SenderKeyDistributionMessage & proto.Message.SenderKeyDistributionMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.SenderKeyDistributionMessage
 			static toObject(m: proto.Message.SenderKeyDistributionMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SenderKeyDistributionMessage {
@@ -14041,6 +14447,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.SharedDeviceContactHashKey & proto.Message.SharedDeviceContactHashKey.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.SharedDeviceContactHashKey
 			static toObject(m: proto.Message.SharedDeviceContactHashKey, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SharedDeviceContactHashKey {
@@ -14069,6 +14476,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.SharedDeviceContactHashKeyRequest & proto.Message.SharedDeviceContactHashKeyRequest.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.SharedDeviceContactHashKeyRequest
 			static toObject(m: proto.Message.SharedDeviceContactHashKeyRequest, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SharedDeviceContactHashKeyRequest {
@@ -14090,6 +14498,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.SharedDeviceContactHashKeyShare & proto.Message.SharedDeviceContactHashKeyShare.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.SharedDeviceContactHashKeyShare
 			static toObject(m: proto.Message.SharedDeviceContactHashKeyShare, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SharedDeviceContactHashKeyShare {
@@ -14117,6 +14526,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.SplitPaymentMessage & proto.Message.SplitPaymentMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.SplitPaymentMessage
 			static toObject(m: proto.Message.SplitPaymentMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SplitPaymentMessage {
@@ -14155,6 +14565,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.SplitPaymentParticipant & proto.Message.SplitPaymentParticipant.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.SplitPaymentParticipant
 			static toObject(m: proto.Message.SplitPaymentParticipant, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SplitPaymentParticipant {
@@ -14183,6 +14594,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.SplitPaymentUpdateMessage & proto.Message.SplitPaymentUpdateMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.SplitPaymentUpdateMessage
 			static toObject(m: proto.Message.SplitPaymentUpdateMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SplitPaymentUpdateMessage {
@@ -14205,6 +14617,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.StatusLinkPreviewMetadata & proto.Message.StatusLinkPreviewMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.StatusLinkPreviewMetadata
 			static toObject(m: proto.Message.StatusLinkPreviewMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace StatusLinkPreviewMetadata {
@@ -14234,6 +14647,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.StatusNotificationMessage & proto.Message.StatusNotificationMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.StatusNotificationMessage
 			static toObject(m: proto.Message.StatusNotificationMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace StatusNotificationMessage {
@@ -14265,6 +14679,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.StatusQuestionAnswerMessage & proto.Message.StatusQuestionAnswerMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.StatusQuestionAnswerMessage
 			static toObject(m: proto.Message.StatusQuestionAnswerMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace StatusQuestionAnswerMessage {
@@ -14290,6 +14705,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.StatusQuotedMessage & proto.Message.StatusQuotedMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.StatusQuotedMessage
 			static toObject(m: proto.Message.StatusQuotedMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace StatusQuotedMessage {
@@ -14319,6 +14735,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.StatusStickerInteractionMessage & proto.Message.StatusStickerInteractionMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.StatusStickerInteractionMessage
 			static toObject(m: proto.Message.StatusStickerInteractionMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace StatusStickerInteractionMessage {
@@ -14369,6 +14786,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.StickerMessage & proto.Message.StickerMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.StickerMessage
 			static toObject(m: proto.Message.StickerMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace StickerMessage {
@@ -14461,6 +14879,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.StickerPackMessage & proto.Message.StickerPackMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.StickerPackMessage
 			static toObject(m: proto.Message.StickerPackMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace StickerPackMessage {
@@ -14532,6 +14951,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.StickerPackMessage.Sticker & proto.Message.StickerPackMessage.Sticker.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.StickerPackMessage.Sticker
 				static toObject(m: proto.Message.StickerPackMessage.Sticker, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Sticker {
@@ -14567,6 +14987,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.StickerSyncRMRMessage & proto.Message.StickerSyncRMRMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.StickerSyncRMRMessage
 			static toObject(m: proto.Message.StickerSyncRMRMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace StickerSyncRMRMessage {
@@ -14594,6 +15015,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.TemplateButtonReplyMessage & proto.Message.TemplateButtonReplyMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.TemplateButtonReplyMessage
 			static toObject(m: proto.Message.TemplateButtonReplyMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace TemplateButtonReplyMessage {
@@ -14632,6 +15054,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.TemplateMessage & proto.Message.TemplateMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.TemplateMessage
 			static toObject(m: proto.Message.TemplateMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace TemplateMessage {
@@ -14676,6 +15099,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.TemplateMessage.FourRowTemplate & proto.Message.TemplateMessage.FourRowTemplate.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.TemplateMessage.FourRowTemplate
 				static toObject(m: proto.Message.TemplateMessage.FourRowTemplate, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace FourRowTemplate {
@@ -14727,6 +15151,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.TemplateMessage.HydratedFourRowTemplate & proto.Message.TemplateMessage.HydratedFourRowTemplate.$Shape
 				static fromObject(d: { [k: string]: any }): proto.Message.TemplateMessage.HydratedFourRowTemplate
 				static toObject(m: proto.Message.TemplateMessage.HydratedFourRowTemplate, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace HydratedFourRowTemplate {
@@ -14773,6 +15198,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.URLMetadata & proto.Message.URLMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.URLMetadata
 			static toObject(m: proto.Message.URLMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace URLMetadata {
@@ -14797,6 +15223,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.VideoEndCard & proto.Message.VideoEndCard.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.VideoEndCard
 			static toObject(m: proto.Message.VideoEndCard, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace VideoEndCard {
@@ -14852,6 +15279,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.VideoMessage & proto.Message.VideoMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.VideoMessage
 			static toObject(m: proto.Message.VideoMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace VideoMessage {
@@ -14950,6 +15378,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.Message.VpcRequestMessage & proto.Message.VpcRequestMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.Message.VpcRequestMessage
 			static toObject(m: proto.Message.VpcRequestMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace VpcRequestMessage {
@@ -14989,6 +15418,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.MessageAddOn & proto.MessageAddOn.$Shape
 		static fromObject(d: { [k: string]: any }): proto.MessageAddOn
 		static toObject(m: proto.MessageAddOn, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace MessageAddOn {
@@ -15036,6 +15466,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.MessageAddOnContextInfo & proto.MessageAddOnContextInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.MessageAddOnContextInfo
 		static toObject(m: proto.MessageAddOnContextInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace MessageAddOnContextInfo {
@@ -15060,6 +15491,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.MessageAssociation & proto.MessageAssociation.$Shape
 		static fromObject(d: { [k: string]: any }): proto.MessageAssociation
 		static toObject(m: proto.MessageAssociation, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace MessageAssociation {
@@ -15131,6 +15563,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.MessageContextInfo & proto.MessageContextInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.MessageContextInfo
 		static toObject(m: proto.MessageContextInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace MessageContextInfo {
@@ -15180,6 +15613,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.MessageKey & proto.MessageKey.$Shape
 		static fromObject(d: { [k: string]: any }): proto.MessageKey
 		static toObject(m: proto.MessageKey, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace MessageKey {
@@ -15206,6 +15640,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.MessageSecretMessage & proto.MessageSecretMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.MessageSecretMessage
 		static toObject(m: proto.MessageSecretMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace MessageSecretMessage {
@@ -15231,6 +15666,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.Money & proto.Money.$Shape
 		static fromObject(d: { [k: string]: any }): proto.Money
 		static toObject(m: proto.Money, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace Money {
@@ -15316,6 +15752,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.MsgOpaqueData & proto.MsgOpaqueData.$Shape
 		static fromObject(d: { [k: string]: any }): proto.MsgOpaqueData
 		static toObject(m: proto.MsgOpaqueData, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace MsgOpaqueData {
@@ -15403,6 +15840,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.MsgOpaqueData.EventLocation & proto.MsgOpaqueData.EventLocation.$Shape
 			static fromObject(d: { [k: string]: any }): proto.MsgOpaqueData.EventLocation
 			static toObject(m: proto.MsgOpaqueData.EventLocation, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace EventLocation {
@@ -15448,6 +15886,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.MsgOpaqueData.MusicData & proto.MsgOpaqueData.MusicData.$Shape
 			static fromObject(d: { [k: string]: any }): proto.MsgOpaqueData.MusicData
 			static toObject(m: proto.MsgOpaqueData.MusicData, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MusicData {
@@ -15490,6 +15929,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.MsgOpaqueData.MusicData.LyricsLine & proto.MsgOpaqueData.MusicData.LyricsLine.$Shape
 				static fromObject(d: { [k: string]: any }): proto.MsgOpaqueData.MusicData.LyricsLine
 				static toObject(m: proto.MsgOpaqueData.MusicData.LyricsLine, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace LyricsLine {
@@ -15516,6 +15956,7 @@ export namespace proto {
 					static decode(r: (PBReader|Uint8Array), l?: number): proto.MsgOpaqueData.MusicData.LyricsLine.WordOffset & proto.MsgOpaqueData.MusicData.LyricsLine.WordOffset.$Shape
 					static fromObject(d: { [k: string]: any }): proto.MsgOpaqueData.MusicData.LyricsLine.WordOffset
 					static toObject(m: proto.MsgOpaqueData.MusicData.LyricsLine.WordOffset, o?: PBConversionOptions): { [k: string]: any }
+					static verify(m: { [k: string]: any }): string|null
 					toJSON(): { [k: string]: any }
 				}
 				namespace WordOffset {
@@ -15551,6 +15992,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.MsgOpaqueData.PollOption & proto.MsgOpaqueData.PollOption.$Shape
 			static fromObject(d: { [k: string]: any }): proto.MsgOpaqueData.PollOption
 			static toObject(m: proto.MsgOpaqueData.PollOption, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PollOption {
@@ -15581,6 +16023,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.MsgOpaqueData.PollVoteSnapshot & proto.MsgOpaqueData.PollVoteSnapshot.$Shape
 			static fromObject(d: { [k: string]: any }): proto.MsgOpaqueData.PollVoteSnapshot
 			static toObject(m: proto.MsgOpaqueData.PollVoteSnapshot, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PollVoteSnapshot {
@@ -15603,6 +16046,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.MsgOpaqueData.PollVotesSnapshot & proto.MsgOpaqueData.PollVotesSnapshot.$Shape
 			static fromObject(d: { [k: string]: any }): proto.MsgOpaqueData.PollVotesSnapshot
 			static toObject(m: proto.MsgOpaqueData.PollVotesSnapshot, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PollVotesSnapshot {
@@ -15626,6 +16070,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.MsgRowOpaqueData & proto.MsgRowOpaqueData.$Shape
 		static fromObject(d: { [k: string]: any }): proto.MsgRowOpaqueData
 		static toObject(m: proto.MsgRowOpaqueData, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace MsgRowOpaqueData {
@@ -15749,6 +16194,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.NoiseCertificate & proto.NoiseCertificate.$Shape
 		static fromObject(d: { [k: string]: any }): proto.NoiseCertificate
 		static toObject(m: proto.NoiseCertificate, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace NoiseCertificate {
@@ -15774,6 +16220,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.NoiseCertificate.Details & proto.NoiseCertificate.Details.$Shape
 			static fromObject(d: { [k: string]: any }): proto.NoiseCertificate.Details
 			static toObject(m: proto.NoiseCertificate.Details, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace Details {
@@ -15800,6 +16247,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.NonE2EEAttestation & proto.NonE2EEAttestation.$Shape
 		static fromObject(d: { [k: string]: any }): proto.NonE2EEAttestation
 		static toObject(m: proto.NonE2EEAttestation, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace NonE2EEAttestation {
@@ -15829,6 +16277,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.NotificationMessageInfo & proto.NotificationMessageInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.NotificationMessageInfo
 		static toObject(m: proto.NotificationMessageInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace NotificationMessageInfo {
@@ -15864,6 +16313,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.NotificationSettings & proto.NotificationSettings.$Shape
 		static fromObject(d: { [k: string]: any }): proto.NotificationSettings
 		static toObject(m: proto.NotificationSettings, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace NotificationSettings {
@@ -15895,6 +16345,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.OmittedConversationMetadata & proto.OmittedConversationMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.OmittedConversationMetadata
 		static toObject(m: proto.OmittedConversationMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace OmittedConversationMetadata {
@@ -15931,6 +16382,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PairingRequest & proto.PairingRequest.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PairingRequest
 		static toObject(m: proto.PairingRequest, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PairingRequest {
@@ -15956,6 +16408,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PastParticipant & proto.PastParticipant.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PastParticipant
 		static toObject(m: proto.PastParticipant, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PastParticipant {
@@ -15984,6 +16437,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PastParticipants & proto.PastParticipants.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PastParticipants
 		static toObject(m: proto.PastParticipants, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PastParticipants {
@@ -16016,6 +16470,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PatchDebugData & proto.PatchDebugData.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PatchDebugData
 		static toObject(m: proto.PatchDebugData, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PatchDebugData {
@@ -16070,6 +16525,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PaymentBackground & proto.PaymentBackground.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PaymentBackground
 		static toObject(m: proto.PaymentBackground, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PaymentBackground {
@@ -16103,6 +16559,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.PaymentBackground.MediaData & proto.PaymentBackground.MediaData.$Shape
 			static fromObject(d: { [k: string]: any }): proto.PaymentBackground.MediaData
 			static toObject(m: proto.PaymentBackground.MediaData, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MediaData {
@@ -16145,6 +16602,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PaymentInfo & proto.PaymentInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PaymentInfo
 		static toObject(m: proto.PaymentInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PaymentInfo {
@@ -16231,6 +16689,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PhoneNumberToLIDMapping & proto.PhoneNumberToLIDMapping.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PhoneNumberToLIDMapping
 		static toObject(m: proto.PhoneNumberToLIDMapping, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PhoneNumberToLIDMapping {
@@ -16255,6 +16714,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PhotoChange & proto.PhotoChange.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PhotoChange
 		static toObject(m: proto.PhotoChange, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PhotoChange {
@@ -16282,6 +16742,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PinInChat & proto.PinInChat.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PinInChat
 		static toObject(m: proto.PinInChat, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PinInChat {
@@ -16315,6 +16776,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.Point & proto.Point.$Shape
 		static fromObject(d: { [k: string]: any }): proto.Point
 		static toObject(m: proto.Point, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace Point {
@@ -16343,6 +16805,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PollAdditionalMetadata & proto.PollAdditionalMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PollAdditionalMetadata
 		static toObject(m: proto.PollAdditionalMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PollAdditionalMetadata {
@@ -16368,6 +16831,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.PollAdditionalMetadata.PollNameHashHistoryEntry & proto.PollAdditionalMetadata.PollNameHashHistoryEntry.$Shape
 			static fromObject(d: { [k: string]: any }): proto.PollAdditionalMetadata.PollNameHashHistoryEntry
 			static toObject(m: proto.PollAdditionalMetadata.PollNameHashHistoryEntry, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PollNameHashHistoryEntry {
@@ -16392,6 +16856,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.PollAdditionalMetadata.PollOptionReplayBase & proto.PollAdditionalMetadata.PollOptionReplayBase.$Shape
 			static fromObject(d: { [k: string]: any }): proto.PollAdditionalMetadata.PollOptionReplayBase
 			static toObject(m: proto.PollAdditionalMetadata.PollOptionReplayBase, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PollOptionReplayBase {
@@ -16416,6 +16881,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.PollAdditionalMetadata.PollOptionReplayBase.Option & proto.PollAdditionalMetadata.PollOptionReplayBase.Option.$Shape
 				static fromObject(d: { [k: string]: any }): proto.PollAdditionalMetadata.PollOptionReplayBase.Option
 				static toObject(m: proto.PollAdditionalMetadata.PollOptionReplayBase.Option, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Option {
@@ -16445,6 +16911,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.PollAdditionalMetadata.PollOptionReplayEntry & proto.PollAdditionalMetadata.PollOptionReplayEntry.$Shape
 			static fromObject(d: { [k: string]: any }): proto.PollAdditionalMetadata.PollOptionReplayEntry
 			static toObject(m: proto.PollAdditionalMetadata.PollOptionReplayEntry, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PollOptionReplayEntry {
@@ -16479,6 +16946,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PollEncValue & proto.PollEncValue.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PollEncValue
 		static toObject(m: proto.PollEncValue, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PollEncValue {
@@ -16506,6 +16974,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PollUpdate & proto.PollUpdate.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PollUpdate
 		static toObject(m: proto.PollUpdate, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PollUpdate {
@@ -16534,6 +17003,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PreKeyRecordStructure & proto.PreKeyRecordStructure.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PreKeyRecordStructure
 		static toObject(m: proto.PreKeyRecordStructure, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PreKeyRecordStructure {
@@ -16564,6 +17034,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PreKeySignalMessage & proto.PreKeySignalMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PreKeySignalMessage
 		static toObject(m: proto.PreKeySignalMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PreKeySignalMessage {
@@ -16592,6 +17063,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PremiumMessageInfo & proto.PremiumMessageInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PremiumMessageInfo
 		static toObject(m: proto.PremiumMessageInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PremiumMessageInfo {
@@ -16614,6 +17086,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.PrimaryEphemeralIdentity & proto.PrimaryEphemeralIdentity.$Shape
 		static fromObject(d: { [k: string]: any }): proto.PrimaryEphemeralIdentity
 		static toObject(m: proto.PrimaryEphemeralIdentity, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace PrimaryEphemeralIdentity {
@@ -16648,6 +17121,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ProcessedVideo & proto.ProcessedVideo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ProcessedVideo
 		static toObject(m: proto.ProcessedVideo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ProcessedVideo {
@@ -16683,6 +17157,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ProloguePayload & proto.ProloguePayload.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ProloguePayload
 		static toObject(m: proto.ProloguePayload, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ProloguePayload {
@@ -16706,6 +17181,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.Pushname & proto.Pushname.$Shape
 		static fromObject(d: { [k: string]: any }): proto.Pushname
 		static toObject(m: proto.Pushname, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace Pushname {
@@ -16727,6 +17203,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.QP & proto.QP.$Shape
 		static fromObject(d: { [k: string]: any }): proto.QP
 		static toObject(m: proto.QP, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace QP {
@@ -16754,6 +17231,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.QP.Filter & proto.QP.Filter.$Shape
 			static fromObject(d: { [k: string]: any }): proto.QP.Filter
 			static toObject(m: proto.QP.Filter, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace Filter {
@@ -16780,6 +17258,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.QP.FilterClause & proto.QP.FilterClause.$Shape
 			static fromObject(d: { [k: string]: any }): proto.QP.FilterClause
 			static toObject(m: proto.QP.FilterClause, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace FilterClause {
@@ -16808,6 +17287,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.QP.FilterParameters & proto.QP.FilterParameters.$Shape
 			static fromObject(d: { [k: string]: any }): proto.QP.FilterParameters
 			static toObject(m: proto.QP.FilterParameters, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace FilterParameters {
@@ -16837,6 +17317,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.QuarantinedMessage & proto.QuarantinedMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.QuarantinedMessage
 		static toObject(m: proto.QuarantinedMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace QuarantinedMessage {
@@ -16863,6 +17344,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.Reaction & proto.Reaction.$Shape
 		static fromObject(d: { [k: string]: any }): proto.Reaction
 		static toObject(m: proto.Reaction, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace Reaction {
@@ -16889,6 +17371,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.RecentEmojiWeight & proto.RecentEmojiWeight.$Shape
 		static fromObject(d: { [k: string]: any }): proto.RecentEmojiWeight
 		static toObject(m: proto.RecentEmojiWeight, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace RecentEmojiWeight {
@@ -16912,6 +17395,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.RecordStructure & proto.RecordStructure.$Shape
 		static fromObject(d: { [k: string]: any }): proto.RecordStructure
 		static toObject(m: proto.RecordStructure, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace RecordStructure {
@@ -16935,6 +17419,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ReportingTokenInfo & proto.ReportingTokenInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ReportingTokenInfo
 		static toObject(m: proto.ReportingTokenInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ReportingTokenInfo {
@@ -16962,6 +17447,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.RoutingInfo & proto.RoutingInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.RoutingInfo
 		static toObject(m: proto.RoutingInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace RoutingInfo {
@@ -16990,6 +17476,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ScheduledMessageMetadata & proto.ScheduledMessageMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ScheduledMessageMetadata
 		static toObject(m: proto.ScheduledMessageMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ScheduledMessageMetadata {
@@ -17016,6 +17503,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SenderKeyDistributionMessage & proto.SenderKeyDistributionMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SenderKeyDistributionMessage
 		static toObject(m: proto.SenderKeyDistributionMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SenderKeyDistributionMessage {
@@ -17042,6 +17530,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SenderKeyMessage & proto.SenderKeyMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SenderKeyMessage
 		static toObject(m: proto.SenderKeyMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SenderKeyMessage {
@@ -17065,6 +17554,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SenderKeyRecordStructure & proto.SenderKeyRecordStructure.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SenderKeyRecordStructure
 		static toObject(m: proto.SenderKeyRecordStructure, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SenderKeyRecordStructure {
@@ -17089,6 +17579,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SenderKeyStateStructure & proto.SenderKeyStateStructure.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SenderKeyStateStructure
 		static toObject(m: proto.SenderKeyStateStructure, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SenderKeyStateStructure {
@@ -17113,6 +17604,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SenderKeyStateStructure.SenderChainKey & proto.SenderKeyStateStructure.SenderChainKey.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SenderKeyStateStructure.SenderChainKey
 			static toObject(m: proto.SenderKeyStateStructure.SenderChainKey, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SenderChainKey {
@@ -17136,6 +17628,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SenderKeyStateStructure.SenderMessageKey & proto.SenderKeyStateStructure.SenderMessageKey.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SenderKeyStateStructure.SenderMessageKey
 			static toObject(m: proto.SenderKeyStateStructure.SenderMessageKey, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SenderMessageKey {
@@ -17159,6 +17652,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SenderKeyStateStructure.SenderSigningKey & proto.SenderKeyStateStructure.SenderSigningKey.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SenderKeyStateStructure.SenderSigningKey
 			static toObject(m: proto.SenderKeyStateStructure.SenderSigningKey, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SenderSigningKey {
@@ -17182,6 +17676,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ServerErrorReceipt & proto.ServerErrorReceipt.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ServerErrorReceipt
 		static toObject(m: proto.ServerErrorReceipt, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ServerErrorReceipt {
@@ -17215,6 +17710,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SessionStructure & proto.SessionStructure.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SessionStructure
 		static toObject(m: proto.SessionStructure, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SessionStructure {
@@ -17250,6 +17746,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SessionStructure.Chain & proto.SessionStructure.Chain.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SessionStructure.Chain
 			static toObject(m: proto.SessionStructure.Chain, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace Chain {
@@ -17274,6 +17771,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.SessionStructure.Chain.ChainKey & proto.SessionStructure.Chain.ChainKey.$Shape
 				static fromObject(d: { [k: string]: any }): proto.SessionStructure.Chain.ChainKey
 				static toObject(m: proto.SessionStructure.Chain.ChainKey, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace ChainKey {
@@ -17299,6 +17797,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.SessionStructure.Chain.MessageKey & proto.SessionStructure.Chain.MessageKey.$Shape
 				static fromObject(d: { [k: string]: any }): proto.SessionStructure.Chain.MessageKey
 				static toObject(m: proto.SessionStructure.Chain.MessageKey, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace MessageKey {
@@ -17330,6 +17829,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SessionStructure.PendingKeyExchange & proto.SessionStructure.PendingKeyExchange.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SessionStructure.PendingKeyExchange
 			static toObject(m: proto.SessionStructure.PendingKeyExchange, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PendingKeyExchange {
@@ -17361,6 +17861,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SessionStructure.PendingPreKey & proto.SessionStructure.PendingPreKey.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SessionStructure.PendingPreKey
 			static toObject(m: proto.SessionStructure.PendingPreKey, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PendingPreKey {
@@ -17389,6 +17890,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SessionTransparencyMetadata & proto.SessionTransparencyMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SessionTransparencyMetadata
 		static toObject(m: proto.SessionTransparencyMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SessionTransparencyMetadata {
@@ -17419,6 +17921,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SignalMessage & proto.SignalMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SignalMessage
 		static toObject(m: proto.SignalMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SignalMessage {
@@ -17447,6 +17950,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SignedPreKeyRecordStructure & proto.SignedPreKeyRecordStructure.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SignedPreKeyRecordStructure
 		static toObject(m: proto.SignedPreKeyRecordStructure, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SignedPreKeyRecordStructure {
@@ -17481,6 +17985,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.StatusAttribution & proto.StatusAttribution.$Shape
 		static fromObject(d: { [k: string]: any }): proto.StatusAttribution
 		static toObject(m: proto.StatusAttribution, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace StatusAttribution {
@@ -17523,6 +18028,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.StatusAttribution.AiCreatedAttribution & proto.StatusAttribution.AiCreatedAttribution.$Shape
 			static fromObject(d: { [k: string]: any }): proto.StatusAttribution.AiCreatedAttribution
 			static toObject(m: proto.StatusAttribution.AiCreatedAttribution, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AiCreatedAttribution {
@@ -17551,6 +18057,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.StatusAttribution.ExternalShare & proto.StatusAttribution.ExternalShare.$Shape
 			static fromObject(d: { [k: string]: any }): proto.StatusAttribution.ExternalShare
 			static toObject(m: proto.StatusAttribution.ExternalShare, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ExternalShare {
@@ -17591,6 +18098,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.StatusAttribution.GroupStatus & proto.StatusAttribution.GroupStatus.$Shape
 			static fromObject(d: { [k: string]: any }): proto.StatusAttribution.GroupStatus
 			static toObject(m: proto.StatusAttribution.GroupStatus, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace GroupStatus {
@@ -17617,6 +18125,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.StatusAttribution.Music & proto.StatusAttribution.Music.$Shape
 			static fromObject(d: { [k: string]: any }): proto.StatusAttribution.Music
 			static toObject(m: proto.StatusAttribution.Music, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace Music {
@@ -17643,6 +18152,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.StatusAttribution.RLAttribution & proto.StatusAttribution.RLAttribution.$Shape
 			static fromObject(d: { [k: string]: any }): proto.StatusAttribution.RLAttribution
 			static toObject(m: proto.StatusAttribution.RLAttribution, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace RLAttribution {
@@ -17671,6 +18181,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.StatusAttribution.StatusReshare & proto.StatusAttribution.StatusReshare.$Shape
 			static fromObject(d: { [k: string]: any }): proto.StatusAttribution.StatusReshare
 			static toObject(m: proto.StatusAttribution.StatusReshare, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace StatusReshare {
@@ -17695,6 +18206,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.StatusAttribution.StatusReshare.Metadata & proto.StatusAttribution.StatusReshare.Metadata.$Shape
 				static fromObject(d: { [k: string]: any }): proto.StatusAttribution.StatusReshare.Metadata
 				static toObject(m: proto.StatusAttribution.StatusReshare.Metadata, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Metadata {
@@ -17729,6 +18241,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.StatusAttribution.StatusTemplate & proto.StatusAttribution.StatusTemplate.$Shape
 			static fromObject(d: { [k: string]: any }): proto.StatusAttribution.StatusTemplate
 			static toObject(m: proto.StatusAttribution.StatusTemplate, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace StatusTemplate {
@@ -17769,6 +18282,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.StatusMentionMessage & proto.StatusMentionMessage.$Shape
 		static fromObject(d: { [k: string]: any }): proto.StatusMentionMessage
 		static toObject(m: proto.StatusMentionMessage, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace StatusMentionMessage {
@@ -17794,6 +18308,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.StatusPSA & proto.StatusPSA.$Shape
 		static fromObject(d: { [k: string]: any }): proto.StatusPSA
 		static toObject(m: proto.StatusPSA, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace StatusPSA {
@@ -17829,6 +18344,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.StickerMetadata & proto.StickerMetadata.$Shape
 		static fromObject(d: { [k: string]: any }): proto.StickerMetadata
 		static toObject(m: proto.StickerMetadata, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace StickerMetadata {
@@ -17866,6 +18382,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionData & proto.SyncActionData.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SyncActionData
 		static toObject(m: proto.SyncActionData, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SyncActionData {
@@ -17987,6 +18504,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue & proto.SyncActionValue.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SyncActionValue
 		static toObject(m: proto.SyncActionValue, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SyncActionValue {
@@ -18194,6 +18712,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.AgentAction & proto.SyncActionValue.AgentAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.AgentAction
 			static toObject(m: proto.SyncActionValue.AgentAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AgentAction {
@@ -18217,6 +18736,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.AiThreadRenameAction & proto.SyncActionValue.AiThreadRenameAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.AiThreadRenameAction
 			static toObject(m: proto.SyncActionValue.AiThreadRenameAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AiThreadRenameAction {
@@ -18238,6 +18758,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.AndroidUnsupportedActions & proto.SyncActionValue.AndroidUnsupportedActions.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.AndroidUnsupportedActions
 			static toObject(m: proto.SyncActionValue.AndroidUnsupportedActions, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AndroidUnsupportedActions {
@@ -18260,6 +18781,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.ArchiveChatAction & proto.SyncActionValue.ArchiveChatAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.ArchiveChatAction
 			static toObject(m: proto.SyncActionValue.ArchiveChatAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ArchiveChatAction {
@@ -18282,6 +18804,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.AutoOrganizeBusinessChatSetting & proto.SyncActionValue.AutoOrganizeBusinessChatSetting.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.AutoOrganizeBusinessChatSetting
 			static toObject(m: proto.SyncActionValue.AutoOrganizeBusinessChatSetting, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AutoOrganizeBusinessChatSetting {
@@ -18304,6 +18827,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.AvatarUpdatedAction & proto.SyncActionValue.AvatarUpdatedAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.AvatarUpdatedAction
 			static toObject(m: proto.SyncActionValue.AvatarUpdatedAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace AvatarUpdatedAction {
@@ -18331,6 +18855,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.BBProPendingCustomerBaseAction & proto.SyncActionValue.BBProPendingCustomerBaseAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.BBProPendingCustomerBaseAction
 			static toObject(m: proto.SyncActionValue.BBProPendingCustomerBaseAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BBProPendingCustomerBaseAction {
@@ -18354,6 +18879,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.BizAISettingsNudgeAction & proto.SyncActionValue.BizAISettingsNudgeAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.BizAISettingsNudgeAction
 			static toObject(m: proto.SyncActionValue.BizAISettingsNudgeAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BizAISettingsNudgeAction {
@@ -18386,6 +18912,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.BotWelcomeRequestAction & proto.SyncActionValue.BotWelcomeRequestAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.BotWelcomeRequestAction
 			static toObject(m: proto.SyncActionValue.BotWelcomeRequestAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BotWelcomeRequestAction {
@@ -18408,6 +18935,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.BroadcastListParticipant & proto.SyncActionValue.BroadcastListParticipant.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.BroadcastListParticipant
 			static toObject(m: proto.SyncActionValue.BroadcastListParticipant, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BroadcastListParticipant {
@@ -18430,6 +18958,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.BubbleLockMessageAction & proto.SyncActionValue.BubbleLockMessageAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.BubbleLockMessageAction
 			static toObject(m: proto.SyncActionValue.BubbleLockMessageAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BubbleLockMessageAction {
@@ -18451,6 +18980,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.BusinessBroadcastAssociationAction & proto.SyncActionValue.BusinessBroadcastAssociationAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.BusinessBroadcastAssociationAction
 			static toObject(m: proto.SyncActionValue.BusinessBroadcastAssociationAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BusinessBroadcastAssociationAction {
@@ -18482,6 +19012,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.BusinessBroadcastCampaignAction & proto.SyncActionValue.BusinessBroadcastCampaignAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.BusinessBroadcastCampaignAction
 			static toObject(m: proto.SyncActionValue.BusinessBroadcastCampaignAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BusinessBroadcastCampaignAction {
@@ -18536,6 +19067,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.BusinessBroadcastInsightsAction & proto.SyncActionValue.BusinessBroadcastInsightsAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.BusinessBroadcastInsightsAction
 			static toObject(m: proto.SyncActionValue.BusinessBroadcastInsightsAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BusinessBroadcastInsightsAction {
@@ -18566,6 +19098,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.BusinessBroadcastListAction & proto.SyncActionValue.BusinessBroadcastListAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.BusinessBroadcastListAction
 			static toObject(m: proto.SyncActionValue.BusinessBroadcastListAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BusinessBroadcastListAction {
@@ -18592,6 +19125,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.BusinessFolderActivationAction & proto.SyncActionValue.BusinessFolderActivationAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.BusinessFolderActivationAction
 			static toObject(m: proto.SyncActionValue.BusinessFolderActivationAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace BusinessFolderActivationAction {
@@ -18613,6 +19147,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.CallLogAction & proto.SyncActionValue.CallLogAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.CallLogAction
 			static toObject(m: proto.SyncActionValue.CallLogAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CallLogAction {
@@ -18634,6 +19169,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.ChatAssignmentAction & proto.SyncActionValue.ChatAssignmentAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.ChatAssignmentAction
 			static toObject(m: proto.SyncActionValue.ChatAssignmentAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ChatAssignmentAction {
@@ -18655,6 +19191,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.ChatAssignmentOpenedStatusAction & proto.SyncActionValue.ChatAssignmentOpenedStatusAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.ChatAssignmentOpenedStatusAction
 			static toObject(m: proto.SyncActionValue.ChatAssignmentOpenedStatusAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ChatAssignmentOpenedStatusAction {
@@ -18676,6 +19213,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.ClearChatAction & proto.SyncActionValue.ClearChatAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.ClearChatAction
 			static toObject(m: proto.SyncActionValue.ClearChatAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ClearChatAction {
@@ -18697,6 +19235,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.CoexV2VersionAction & proto.SyncActionValue.CoexV2VersionAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.CoexV2VersionAction
 			static toObject(m: proto.SyncActionValue.CoexV2VersionAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CoexV2VersionAction {
@@ -18718,6 +19257,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.CommunityNestingStateAction & proto.SyncActionValue.CommunityNestingStateAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.CommunityNestingStateAction
 			static toObject(m: proto.SyncActionValue.CommunityNestingStateAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CommunityNestingStateAction {
@@ -18750,6 +19290,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.ContactAction & proto.SyncActionValue.ContactAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.ContactAction
 			static toObject(m: proto.SyncActionValue.ContactAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ContactAction {
@@ -18777,6 +19318,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.ContactManagerMetadataAction & proto.SyncActionValue.ContactManagerMetadataAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.ContactManagerMetadataAction
 			static toObject(m: proto.SyncActionValue.ContactManagerMetadataAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ContactManagerMetadataAction {
@@ -18798,6 +19340,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.CtwaMessageReceivedAction & proto.SyncActionValue.CtwaMessageReceivedAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.CtwaMessageReceivedAction
 			static toObject(m: proto.SyncActionValue.CtwaMessageReceivedAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CtwaMessageReceivedAction {
@@ -18819,6 +19362,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.CtwaPerCustomerDataSharingAction & proto.SyncActionValue.CtwaPerCustomerDataSharingAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.CtwaPerCustomerDataSharingAction
 			static toObject(m: proto.SyncActionValue.CtwaPerCustomerDataSharingAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CtwaPerCustomerDataSharingAction {
@@ -18843,6 +19387,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.CustomPaymentMethod & proto.SyncActionValue.CustomPaymentMethod.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.CustomPaymentMethod
 			static toObject(m: proto.SyncActionValue.CustomPaymentMethod, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CustomPaymentMethod {
@@ -18868,6 +19413,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.CustomPaymentMethodMetadata & proto.SyncActionValue.CustomPaymentMethodMetadata.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.CustomPaymentMethodMetadata
 			static toObject(m: proto.SyncActionValue.CustomPaymentMethodMetadata, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CustomPaymentMethodMetadata {
@@ -18890,6 +19436,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.CustomPaymentMethodsAction & proto.SyncActionValue.CustomPaymentMethodsAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.CustomPaymentMethodsAction
 			static toObject(m: proto.SyncActionValue.CustomPaymentMethodsAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CustomPaymentMethodsAction {
@@ -18921,6 +19468,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.CustomerDataAction & proto.SyncActionValue.CustomerDataAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.CustomerDataAction
 			static toObject(m: proto.SyncActionValue.CustomerDataAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CustomerDataAction {
@@ -18952,6 +19500,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.DeleteChatAction & proto.SyncActionValue.DeleteChatAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.DeleteChatAction
 			static toObject(m: proto.SyncActionValue.DeleteChatAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace DeleteChatAction {
@@ -18974,6 +19523,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.DeleteIndividualCallLogAction & proto.SyncActionValue.DeleteIndividualCallLogAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.DeleteIndividualCallLogAction
 			static toObject(m: proto.SyncActionValue.DeleteIndividualCallLogAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace DeleteIndividualCallLogAction {
@@ -18997,6 +19547,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.DeleteMessageForMeAction & proto.SyncActionValue.DeleteMessageForMeAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.DeleteMessageForMeAction
 			static toObject(m: proto.SyncActionValue.DeleteMessageForMeAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace DeleteMessageForMeAction {
@@ -19019,6 +19570,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.DetectedOutcomesStatusAction & proto.SyncActionValue.DetectedOutcomesStatusAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.DetectedOutcomesStatusAction
 			static toObject(m: proto.SyncActionValue.DetectedOutcomesStatusAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace DetectedOutcomesStatusAction {
@@ -19040,6 +19592,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.ExternalWebBetaAction & proto.SyncActionValue.ExternalWebBetaAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.ExternalWebBetaAction
 			static toObject(m: proto.SyncActionValue.ExternalWebBetaAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ExternalWebBetaAction {
@@ -19061,6 +19614,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.FavoritesAction & proto.SyncActionValue.FavoritesAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.FavoritesAction
 			static toObject(m: proto.SyncActionValue.FavoritesAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace FavoritesAction {
@@ -19081,6 +19635,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.FavoritesAction.Favorite & proto.SyncActionValue.FavoritesAction.Favorite.$Shape
 				static fromObject(d: { [k: string]: any }): proto.SyncActionValue.FavoritesAction.Favorite
 				static toObject(m: proto.SyncActionValue.FavoritesAction.Favorite, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Favorite {
@@ -19103,6 +19658,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.GroupHistoryToggleAction & proto.SyncActionValue.GroupHistoryToggleAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.GroupHistoryToggleAction
 			static toObject(m: proto.SyncActionValue.GroupHistoryToggleAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace GroupHistoryToggleAction {
@@ -19130,6 +19686,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.HatchCVMSecretAction & proto.SyncActionValue.HatchCVMSecretAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.HatchCVMSecretAction
 			static toObject(m: proto.SyncActionValue.HatchCVMSecretAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace HatchCVMSecretAction {
@@ -19153,6 +19710,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.InteractiveMessageAction & proto.SyncActionValue.InteractiveMessageAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.InteractiveMessageAction
 			static toObject(m: proto.SyncActionValue.InteractiveMessageAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace InteractiveMessageAction {
@@ -19178,6 +19736,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.KeyExpiration & proto.SyncActionValue.KeyExpiration.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.KeyExpiration
 			static toObject(m: proto.SyncActionValue.KeyExpiration, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace KeyExpiration {
@@ -19200,6 +19759,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.LabelAssociationAction & proto.SyncActionValue.LabelAssociationAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.LabelAssociationAction
 			static toObject(m: proto.SyncActionValue.LabelAssociationAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace LabelAssociationAction {
@@ -19230,6 +19790,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.LabelEditAction & proto.SyncActionValue.LabelEditAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.LabelEditAction
 			static toObject(m: proto.SyncActionValue.LabelEditAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace LabelEditAction {
@@ -19282,6 +19843,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.LabelReorderingAction & proto.SyncActionValue.LabelReorderingAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.LabelReorderingAction
 			static toObject(m: proto.SyncActionValue.LabelReorderingAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace LabelReorderingAction {
@@ -19303,6 +19865,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.LabelSublistAction & proto.SyncActionValue.LabelSublistAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.LabelSublistAction
 			static toObject(m: proto.SyncActionValue.LabelSublistAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace LabelSublistAction {
@@ -19327,6 +19890,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.LidContactAction & proto.SyncActionValue.LidContactAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.LidContactAction
 			static toObject(m: proto.SyncActionValue.LidContactAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace LidContactAction {
@@ -19351,6 +19915,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.LocaleSetting & proto.SyncActionValue.LocaleSetting.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.LocaleSetting
 			static toObject(m: proto.SyncActionValue.LocaleSetting, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace LocaleSetting {
@@ -19372,6 +19937,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.LockChatAction & proto.SyncActionValue.LockChatAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.LockChatAction
 			static toObject(m: proto.SyncActionValue.LockChatAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace LockChatAction {
@@ -19394,6 +19960,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.MaibaAIFeaturesControlAction & proto.SyncActionValue.MaibaAIFeaturesControlAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.MaibaAIFeaturesControlAction
 			static toObject(m: proto.SyncActionValue.MaibaAIFeaturesControlAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MaibaAIFeaturesControlAction {
@@ -19427,6 +19994,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.MarkChatAsReadAction & proto.SyncActionValue.MarkChatAsReadAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.MarkChatAsReadAction
 			static toObject(m: proto.SyncActionValue.MarkChatAsReadAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MarkChatAsReadAction {
@@ -19455,6 +20023,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.MarketingMessageAction & proto.SyncActionValue.MarketingMessageAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.MarketingMessageAction
 			static toObject(m: proto.SyncActionValue.MarketingMessageAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MarketingMessageAction {
@@ -19485,6 +20054,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.MarketingMessageBroadcastAction & proto.SyncActionValue.MarketingMessageBroadcastAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.MarketingMessageBroadcastAction
 			static toObject(m: proto.SyncActionValue.MarketingMessageBroadcastAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MarketingMessageBroadcastAction {
@@ -19509,6 +20079,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.MerchantPaymentPartnerAction & proto.SyncActionValue.MerchantPaymentPartnerAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.MerchantPaymentPartnerAction
 			static toObject(m: proto.SyncActionValue.MerchantPaymentPartnerAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MerchantPaymentPartnerAction {
@@ -19538,6 +20109,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.MusicUserIdAction & proto.SyncActionValue.MusicUserIdAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.MusicUserIdAction
 			static toObject(m: proto.SyncActionValue.MusicUserIdAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MusicUserIdAction {
@@ -19563,6 +20135,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.MuteAction & proto.SyncActionValue.MuteAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.MuteAction
 			static toObject(m: proto.SyncActionValue.MuteAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace MuteAction {
@@ -19587,6 +20160,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.NctSaltSyncAction & proto.SyncActionValue.NctSaltSyncAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.NctSaltSyncAction
 			static toObject(m: proto.SyncActionValue.NctSaltSyncAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace NctSaltSyncAction {
@@ -19608,6 +20182,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.NewsletterSavedInterestsAction & proto.SyncActionValue.NewsletterSavedInterestsAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.NewsletterSavedInterestsAction
 			static toObject(m: proto.SyncActionValue.NewsletterSavedInterestsAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace NewsletterSavedInterestsAction {
@@ -19633,6 +20208,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.NoteEditAction & proto.SyncActionValue.NoteEditAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.NoteEditAction
 			static toObject(m: proto.SyncActionValue.NoteEditAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace NoteEditAction {
@@ -19662,6 +20238,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.NotificationActivitySettingAction & proto.SyncActionValue.NotificationActivitySettingAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.NotificationActivitySettingAction
 			static toObject(m: proto.SyncActionValue.NotificationActivitySettingAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace NotificationActivitySettingAction {
@@ -19689,6 +20266,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.NuxAction & proto.SyncActionValue.NuxAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.NuxAction
 			static toObject(m: proto.SyncActionValue.NuxAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace NuxAction {
@@ -19711,6 +20289,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.OutContactAction & proto.SyncActionValue.OutContactAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.OutContactAction
 			static toObject(m: proto.SyncActionValue.OutContactAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace OutContactAction {
@@ -19733,6 +20312,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.PaymentInfoAction & proto.SyncActionValue.PaymentInfoAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.PaymentInfoAction
 			static toObject(m: proto.SyncActionValue.PaymentInfoAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PaymentInfoAction {
@@ -19755,6 +20335,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.PaymentTosAction & proto.SyncActionValue.PaymentTosAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.PaymentTosAction
 			static toObject(m: proto.SyncActionValue.PaymentTosAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PaymentTosAction {
@@ -19780,6 +20361,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.PinAction & proto.SyncActionValue.PinAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.PinAction
 			static toObject(m: proto.SyncActionValue.PinAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PinAction {
@@ -19801,6 +20383,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.PnForLidChatAction & proto.SyncActionValue.PnForLidChatAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.PnForLidChatAction
 			static toObject(m: proto.SyncActionValue.PnForLidChatAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PnForLidChatAction {
@@ -19822,6 +20405,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.PrimaryFeature & proto.SyncActionValue.PrimaryFeature.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.PrimaryFeature
 			static toObject(m: proto.SyncActionValue.PrimaryFeature, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PrimaryFeature {
@@ -19843,6 +20427,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.PrimaryVersionAction & proto.SyncActionValue.PrimaryVersionAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.PrimaryVersionAction
 			static toObject(m: proto.SyncActionValue.PrimaryVersionAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PrimaryVersionAction {
@@ -19864,6 +20449,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.PrivacySettingChannelsPersonalisedRecommendationAction & proto.SyncActionValue.PrivacySettingChannelsPersonalisedRecommendationAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.PrivacySettingChannelsPersonalisedRecommendationAction
 			static toObject(m: proto.SyncActionValue.PrivacySettingChannelsPersonalisedRecommendationAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PrivacySettingChannelsPersonalisedRecommendationAction {
@@ -19885,6 +20471,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.PrivacySettingDisableLinkPreviewsAction & proto.SyncActionValue.PrivacySettingDisableLinkPreviewsAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.PrivacySettingDisableLinkPreviewsAction
 			static toObject(m: proto.SyncActionValue.PrivacySettingDisableLinkPreviewsAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PrivacySettingDisableLinkPreviewsAction {
@@ -19906,6 +20493,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.PrivacySettingRelayAllCalls & proto.SyncActionValue.PrivacySettingRelayAllCalls.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.PrivacySettingRelayAllCalls
 			static toObject(m: proto.SyncActionValue.PrivacySettingRelayAllCalls, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PrivacySettingRelayAllCalls {
@@ -19927,6 +20515,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.PrivateProcessingSettingAction & proto.SyncActionValue.PrivateProcessingSettingAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.PrivateProcessingSettingAction
 			static toObject(m: proto.SyncActionValue.PrivateProcessingSettingAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PrivateProcessingSettingAction {
@@ -19953,6 +20542,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.PushNameSetting & proto.SyncActionValue.PushNameSetting.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.PushNameSetting
 			static toObject(m: proto.SyncActionValue.PushNameSetting, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace PushNameSetting {
@@ -19979,6 +20569,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.QuickReplyAction & proto.SyncActionValue.QuickReplyAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.QuickReplyAction
 			static toObject(m: proto.SyncActionValue.QuickReplyAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace QuickReplyAction {
@@ -20005,6 +20596,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.RecentEmojiWeightsAction & proto.SyncActionValue.RecentEmojiWeightsAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.RecentEmojiWeightsAction
 			static toObject(m: proto.SyncActionValue.RecentEmojiWeightsAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace RecentEmojiWeightsAction {
@@ -20026,6 +20618,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.RemoveRecentStickerAction & proto.SyncActionValue.RemoveRecentStickerAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.RemoveRecentStickerAction
 			static toObject(m: proto.SyncActionValue.RemoveRecentStickerAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace RemoveRecentStickerAction {
@@ -20081,6 +20674,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.SettingsSyncAction & proto.SyncActionValue.SettingsSyncAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.SettingsSyncAction
 			static toObject(m: proto.SyncActionValue.SettingsSyncAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SettingsSyncAction {
@@ -20198,6 +20792,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.SharedDeviceAllowlistAction & proto.SyncActionValue.SharedDeviceAllowlistAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.SharedDeviceAllowlistAction
 			static toObject(m: proto.SyncActionValue.SharedDeviceAllowlistAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SharedDeviceAllowlistAction {
@@ -20220,6 +20815,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.SharedDeviceSecretAction & proto.SyncActionValue.SharedDeviceSecretAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.SharedDeviceSecretAction
 			static toObject(m: proto.SyncActionValue.SharedDeviceSecretAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SharedDeviceSecretAction {
@@ -20242,6 +20838,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.StarAction & proto.SyncActionValue.StarAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.StarAction
 			static toObject(m: proto.SyncActionValue.StarAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace StarAction {
@@ -20263,6 +20860,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.StatusPostOptInNotificationPreferencesAction & proto.SyncActionValue.StatusPostOptInNotificationPreferencesAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.StatusPostOptInNotificationPreferencesAction
 			static toObject(m: proto.SyncActionValue.StatusPostOptInNotificationPreferencesAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace StatusPostOptInNotificationPreferencesAction {
@@ -20289,6 +20887,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.StatusPrivacyAction & proto.SyncActionValue.StatusPrivacyAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.StatusPrivacyAction
 			static toObject(m: proto.SyncActionValue.StatusPrivacyAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace StatusPrivacyAction {
@@ -20318,6 +20917,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.StatusPrivacyAction.CustomList & proto.SyncActionValue.StatusPrivacyAction.CustomList.$Shape
 				static fromObject(d: { [k: string]: any }): proto.SyncActionValue.StatusPrivacyAction.CustomList
 				static toObject(m: proto.SyncActionValue.StatusPrivacyAction.CustomList, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace CustomList {
@@ -20363,6 +20963,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.StickerAction & proto.SyncActionValue.StickerAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.StickerAction
 			static toObject(m: proto.SyncActionValue.StickerAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace StickerAction {
@@ -20398,6 +20999,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.SubscriptionAction & proto.SyncActionValue.SubscriptionAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.SubscriptionAction
 			static toObject(m: proto.SyncActionValue.SubscriptionAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SubscriptionAction {
@@ -20422,6 +21024,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.SubscriptionsSyncV2Action & proto.SyncActionValue.SubscriptionsSyncV2Action.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.SubscriptionsSyncV2Action
 			static toObject(m: proto.SyncActionValue.SubscriptionsSyncV2Action, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SubscriptionsSyncV2Action {
@@ -20446,6 +21049,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.SubscriptionsSyncV2Action.PaidFeature & proto.SyncActionValue.SubscriptionsSyncV2Action.PaidFeature.$Shape
 				static fromObject(d: { [k: string]: any }): proto.SyncActionValue.SubscriptionsSyncV2Action.PaidFeature
 				static toObject(m: proto.SyncActionValue.SubscriptionsSyncV2Action.PaidFeature, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace PaidFeature {
@@ -20477,6 +21081,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.SubscriptionsSyncV2Action.SubscriptionInfo & proto.SyncActionValue.SubscriptionsSyncV2Action.SubscriptionInfo.$Shape
 				static fromObject(d: { [k: string]: any }): proto.SyncActionValue.SubscriptionsSyncV2Action.SubscriptionInfo
 				static toObject(m: proto.SyncActionValue.SubscriptionsSyncV2Action.SubscriptionInfo, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace SubscriptionInfo {
@@ -20507,6 +21112,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.SyncActionMessage & proto.SyncActionValue.SyncActionMessage.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.SyncActionMessage
 			static toObject(m: proto.SyncActionValue.SyncActionMessage, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SyncActionMessage {
@@ -20531,6 +21137,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.SyncActionMessageRange & proto.SyncActionValue.SyncActionMessageRange.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.SyncActionMessageRange
 			static toObject(m: proto.SyncActionValue.SyncActionMessageRange, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace SyncActionMessageRange {
@@ -20554,6 +21161,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.ThreadPinAction & proto.SyncActionValue.ThreadPinAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.ThreadPinAction
 			static toObject(m: proto.SyncActionValue.ThreadPinAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace ThreadPinAction {
@@ -20575,6 +21183,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.TimeFormatAction & proto.SyncActionValue.TimeFormatAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.TimeFormatAction
 			static toObject(m: proto.SyncActionValue.TimeFormatAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace TimeFormatAction {
@@ -20596,6 +21205,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.UGCBot & proto.SyncActionValue.UGCBot.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.UGCBot
 			static toObject(m: proto.SyncActionValue.UGCBot, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace UGCBot {
@@ -20617,6 +21227,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.UnarchiveChatsSetting & proto.SyncActionValue.UnarchiveChatsSetting.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.UnarchiveChatsSetting
 			static toObject(m: proto.SyncActionValue.UnarchiveChatsSetting, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace UnarchiveChatsSetting {
@@ -20638,6 +21249,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.UserStatusMuteAction & proto.SyncActionValue.UserStatusMuteAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.UserStatusMuteAction
 			static toObject(m: proto.SyncActionValue.UserStatusMuteAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace UserStatusMuteAction {
@@ -20659,6 +21271,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.UsernameChatStartModeAction & proto.SyncActionValue.UsernameChatStartModeAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.UsernameChatStartModeAction
 			static toObject(m: proto.SyncActionValue.UsernameChatStartModeAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace UsernameChatStartModeAction {
@@ -20684,6 +21297,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.WASARootSecretAction & proto.SyncActionValue.WASARootSecretAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.WASARootSecretAction
 			static toObject(m: proto.SyncActionValue.WASARootSecretAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace WASARootSecretAction {
@@ -20707,6 +21321,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.WASARootSecretAction.RootSecretEntry & proto.SyncActionValue.WASARootSecretAction.RootSecretEntry.$Shape
 				static fromObject(d: { [k: string]: any }): proto.SyncActionValue.WASARootSecretAction.RootSecretEntry
 				static toObject(m: proto.SyncActionValue.WASARootSecretAction.RootSecretEntry, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace RootSecretEntry {
@@ -20736,6 +21351,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.WaffleAccountLinkStateAction & proto.SyncActionValue.WaffleAccountLinkStateAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.WaffleAccountLinkStateAction
 			static toObject(m: proto.SyncActionValue.WaffleAccountLinkStateAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace WaffleAccountLinkStateAction {
@@ -20762,6 +21378,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncActionValue.WamoUserIdentifierAction & proto.SyncActionValue.WamoUserIdentifierAction.$Shape
 			static fromObject(d: { [k: string]: any }): proto.SyncActionValue.WamoUserIdentifierAction
 			static toObject(m: proto.SyncActionValue.WamoUserIdentifierAction, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace WamoUserIdentifierAction {
@@ -20784,6 +21401,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncdIndex & proto.SyncdIndex.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SyncdIndex
 		static toObject(m: proto.SyncdIndex, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SyncdIndex {
@@ -20806,6 +21424,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncdMutation & proto.SyncdMutation.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SyncdMutation
 		static toObject(m: proto.SyncdMutation, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SyncdMutation {
@@ -20832,6 +21451,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncdMutations & proto.SyncdMutations.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SyncdMutations
 		static toObject(m: proto.SyncdMutations, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SyncdMutations {
@@ -20861,6 +21481,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncdPatch & proto.SyncdPatch.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SyncdPatch
 		static toObject(m: proto.SyncdPatch, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SyncdPatch {
@@ -20892,6 +21513,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncdPlainTextRecord & proto.SyncdPlainTextRecord.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SyncdPlainTextRecord
 		static toObject(m: proto.SyncdPlainTextRecord, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SyncdPlainTextRecord {
@@ -20922,6 +21544,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncdRecord & proto.SyncdRecord.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SyncdRecord
 		static toObject(m: proto.SyncdRecord, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SyncdRecord {
@@ -20948,6 +21571,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncdSnapshot & proto.SyncdSnapshot.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SyncdSnapshot
 		static toObject(m: proto.SyncdSnapshot, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SyncdSnapshot {
@@ -20975,6 +21599,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncdSnapshotRecovery & proto.SyncdSnapshotRecovery.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SyncdSnapshotRecovery
 		static toObject(m: proto.SyncdSnapshotRecovery, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SyncdSnapshotRecovery {
@@ -21005,6 +21630,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncdValue & proto.SyncdValue.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SyncdValue
 		static toObject(m: proto.SyncdValue, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SyncdValue {
@@ -21026,6 +21652,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.SyncdVersion & proto.SyncdVersion.$Shape
 		static fromObject(d: { [k: string]: any }): proto.SyncdVersion
 		static toObject(m: proto.SyncdVersion, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace SyncdVersion {
@@ -21048,6 +21675,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.TapLinkAction & proto.TapLinkAction.$Shape
 		static fromObject(d: { [k: string]: any }): proto.TapLinkAction
 		static toObject(m: proto.TapLinkAction, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace TapLinkAction {
@@ -21074,6 +21702,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.TemplateButton & proto.TemplateButton.$Shape
 		static fromObject(d: { [k: string]: any }): proto.TemplateButton
 		static toObject(m: proto.TemplateButton, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace TemplateButton {
@@ -21107,6 +21736,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.TemplateButton.CallButton & proto.TemplateButton.CallButton.$Shape
 			static fromObject(d: { [k: string]: any }): proto.TemplateButton.CallButton
 			static toObject(m: proto.TemplateButton.CallButton, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace CallButton {
@@ -21134,6 +21764,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.TemplateButton.QuickReplyButton & proto.TemplateButton.QuickReplyButton.$Shape
 			static fromObject(d: { [k: string]: any }): proto.TemplateButton.QuickReplyButton
 			static toObject(m: proto.TemplateButton.QuickReplyButton, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace QuickReplyButton {
@@ -21161,6 +21792,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.TemplateButton.URLButton & proto.TemplateButton.URLButton.$Shape
 			static fromObject(d: { [k: string]: any }): proto.TemplateButton.URLButton
 			static toObject(m: proto.TemplateButton.URLButton, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace URLButton {
@@ -21189,6 +21821,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.ThreadID & proto.ThreadID.$Shape
 		static fromObject(d: { [k: string]: any }): proto.ThreadID
 		static toObject(m: proto.ThreadID, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace ThreadID {
@@ -21218,6 +21851,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.UnCountedAssociatedMessageList & proto.UnCountedAssociatedMessageList.$Shape
 		static fromObject(d: { [k: string]: any }): proto.UnCountedAssociatedMessageList
 		static toObject(m: proto.UnCountedAssociatedMessageList, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace UnCountedAssociatedMessageList {
@@ -21247,6 +21881,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.UnCountedAssociatedMessageListWithMessageBytes & proto.UnCountedAssociatedMessageListWithMessageBytes.$Shape
 		static fromObject(d: { [k: string]: any }): proto.UnCountedAssociatedMessageListWithMessageBytes
 		static toObject(m: proto.UnCountedAssociatedMessageListWithMessageBytes, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace UnCountedAssociatedMessageListWithMessageBytes {
@@ -21269,6 +21904,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.UrlTrackingMap & proto.UrlTrackingMap.$Shape
 		static fromObject(d: { [k: string]: any }): proto.UrlTrackingMap
 		static toObject(m: proto.UrlTrackingMap, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace UrlTrackingMap {
@@ -21292,6 +21928,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.UrlTrackingMap.UrlTrackingMapElement & proto.UrlTrackingMap.UrlTrackingMapElement.$Shape
 			static fromObject(d: { [k: string]: any }): proto.UrlTrackingMap.UrlTrackingMapElement
 			static toObject(m: proto.UrlTrackingMap.UrlTrackingMapElement, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace UrlTrackingMapElement {
@@ -21320,6 +21957,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.UserPassword & proto.UserPassword.$Shape
 		static fromObject(d: { [k: string]: any }): proto.UserPassword
 		static toObject(m: proto.UserPassword, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace UserPassword {
@@ -21359,6 +21997,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.UserPassword.TransformerArg & proto.UserPassword.TransformerArg.$Shape
 			static fromObject(d: { [k: string]: any }): proto.UserPassword.TransformerArg
 			static toObject(m: proto.UserPassword.TransformerArg, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace TransformerArg {
@@ -21386,6 +22025,7 @@ export namespace proto {
 				static decode(r: (PBReader|Uint8Array), l?: number): proto.UserPassword.TransformerArg.Value & proto.UserPassword.TransformerArg.Value.$Shape
 				static fromObject(d: { [k: string]: any }): proto.UserPassword.TransformerArg.Value
 				static toObject(m: proto.UserPassword.TransformerArg.Value, o?: PBConversionOptions): { [k: string]: any }
+				static verify(m: { [k: string]: any }): string|null
 				toJSON(): { [k: string]: any }
 			}
 			namespace Value {
@@ -21422,6 +22062,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.UserReceipt & proto.UserReceipt.$Shape
 		static fromObject(d: { [k: string]: any }): proto.UserReceipt
 		static toObject(m: proto.UserReceipt, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace UserReceipt {
@@ -21450,6 +22091,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.VerifiedNameCertificate & proto.VerifiedNameCertificate.$Shape
 		static fromObject(d: { [k: string]: any }): proto.VerifiedNameCertificate
 		static toObject(m: proto.VerifiedNameCertificate, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace VerifiedNameCertificate {
@@ -21476,6 +22118,7 @@ export namespace proto {
 			static decode(r: (PBReader|Uint8Array), l?: number): proto.VerifiedNameCertificate.Details & proto.VerifiedNameCertificate.Details.$Shape
 			static fromObject(d: { [k: string]: any }): proto.VerifiedNameCertificate.Details
 			static toObject(m: proto.VerifiedNameCertificate.Details, o?: PBConversionOptions): { [k: string]: any }
+			static verify(m: { [k: string]: any }): string|null
 			toJSON(): { [k: string]: any }
 		}
 		namespace Details {
@@ -21504,6 +22147,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.WallpaperSettings & proto.WallpaperSettings.$Shape
 		static fromObject(d: { [k: string]: any }): proto.WallpaperSettings
 		static toObject(m: proto.WallpaperSettings, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace WallpaperSettings {
@@ -21571,6 +22215,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.WebFeatures & proto.WebFeatures.$Shape
 		static fromObject(d: { [k: string]: any }): proto.WebFeatures
 		static toObject(m: proto.WebFeatures, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace WebFeatures {
@@ -21719,6 +22364,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.WebMessageInfo & proto.WebMessageInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.WebMessageInfo
 		static toObject(m: proto.WebMessageInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace WebMessageInfo {
@@ -22174,6 +22820,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.WebMessageInfoWithMessageBytes & proto.WebMessageInfoWithMessageBytes.$Shape
 		static fromObject(d: { [k: string]: any }): proto.WebMessageInfoWithMessageBytes
 		static toObject(m: proto.WebMessageInfoWithMessageBytes, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace WebMessageInfoWithMessageBytes {
@@ -22199,6 +22846,7 @@ export namespace proto {
 		static decode(r: (PBReader|Uint8Array), l?: number): proto.WebNotificationsInfo & proto.WebNotificationsInfo.$Shape
 		static fromObject(d: { [k: string]: any }): proto.WebNotificationsInfo
 		static toObject(m: proto.WebNotificationsInfo, o?: PBConversionOptions): { [k: string]: any }
+		static verify(m: { [k: string]: any }): string|null
 		toJSON(): { [k: string]: any }
 	}
 	namespace WebNotificationsInfo {
