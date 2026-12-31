@@ -56,6 +56,7 @@ export namespace DEFAULT_CONNECTION_CONFIG {
         isLevelEnabled: () => false;
     }>;
     export let emitOwnEvents: boolean;
+    export let aiLabel: boolean;
     export let defaultQueryTimeoutMs: number;
     export let customUploadHosts: never[];
     export let retryRequestDelayMs: number;
@@ -182,3 +183,4 @@ import { proto } from '../../WAProto/index.js';
 declare const version: number[];
 import { makeLibSignalRepository } from '../Signal/libsignal.js';
 export {};
+

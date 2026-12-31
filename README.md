@@ -48,6 +48,7 @@ npm i trinabaileys
 - **Bot detection (`isBot`)** — heuristic check, from the message ID pattern, whether a message was most likely sent by a bot library instead of an official WhatsApp client.
 - **Nested quoted messages** — `getQuotedChain`, `getDeepestQuotedMessage`, and `downloadQuotedMedia` walk quoted-inside-quoted messages, so replying to a sticker that quoted a photo can still fetch the original photo and its caption.
 - **Proto verify** — every WAProto type carries a protobufjs-style `verify(message)` (returns `null` when valid, otherwise a string describing the first problem).
+- **Automatic AI label (`aiLabel`)** — create the socket with `aiLabel: true` and every message sent to a private chat automatically carries WhatsApp's AI label, no per-message flag needed. Group, status, and newsletter messages are left unlabeled. A single message can opt out with `ai: false`, or opt in on its own with `ai: true` when the global option is off.
 - No obfuscation, and no auto-follow channel (newsletter) behavior.
 
 ```js
@@ -58,6 +59,10 @@ isBot(message) // true when the message ID looks bot-generated (heuristic)
 const deepest = getDeepestQuotedMessage(message)
 deepest?.caption // caption of the innermost quoted message, if any
 const buffer = await downloadQuotedMedia(message, 'buffer')
+
+const sock = makeWASocket({ aiLabel: true }) // AI label on all private-chat messages
+await sock.sendMessage(jid, { text: 'halo' }) // labeled automatically
+await sock.sendMessage(jid, { text: 'halo', ai: false }) // opt out for this one
 
 proto.Message.verify({ conversation: 'hi' }) // null
 proto.Message.verify({ conversation: 123 }) // '.proto.Message.conversation: string expected'
