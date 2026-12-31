@@ -52,12 +52,12 @@ npm i trinabaileys
 - No obfuscation, and no auto-follow channel (newsletter) behavior.
 
 ```js
-import { isBot, getDeepestQuotedMessage, downloadQuotedMedia, proto } from 'trinabaileys'
+import { isBot, getDeepestQuotedMediaMessage, downloadQuotedMedia, proto } from 'trinabaileys'
 
 isBot(message) // true when the message ID looks bot-generated (heuristic)
 
-const deepest = getDeepestQuotedMessage(message)
-deepest?.caption // caption of the innermost quoted message, if any
+const media = getDeepestQuotedMediaMessage(message)
+media?.caption // caption of the deepest quoted media message, if any
 const buffer = await downloadQuotedMedia(message, 'buffer')
 
 const sock = makeWASocket({ aiLabel: true }) // AI label on all private-chat messages

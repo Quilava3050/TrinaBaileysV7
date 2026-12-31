@@ -44,6 +44,7 @@ export function downloadMediaMessage(message: any, type: any, options: any, ctx:
 export function getQuotedMessage(input: any): any;
 export function getQuotedChain(input: any, maxDepth?: number): any[];
 export function getDeepestQuotedMessage(input: any, maxDepth?: number): any;
+export function getDeepestQuotedMediaMessage(input: any, maxDepth?: number): any;
 export function downloadQuotedMedia(input: any, type?: any, options?: any, ctx?: any): Promise<any>;
 export function assertMediaContent(content: any): any;
 export function shouldIncludeBizBinaryNode(message: any): boolean;
